@@ -1,0 +1,6038 @@
+{
+  "A1": {
+    "vocab": [
+      {
+        "es": "bonjour",
+        "ar": "صباح الخير أو مرحباً"
+      },
+      {
+        "es": "bonsoir",
+        "ar": "مساء الخير"
+      },
+      {
+        "es": "salut",
+        "ar": "أهلاً"
+      },
+      {
+        "es": "au revoir",
+        "ar": "إلى اللقاء"
+      },
+      {
+        "es": "merci",
+        "ar": "شكراً"
+      },
+      {
+        "es": "s’il vous plaît",
+        "ar": "من فضلك"
+      },
+      {
+        "es": "oui",
+        "ar": "نعم"
+      },
+      {
+        "es": "non",
+        "ar": "لا"
+      },
+      {
+        "es": "pardon",
+        "ar": "عفواً"
+      },
+      {
+        "es": "enchanté",
+        "ar": "تشرفت بمعرفتك"
+      },
+      {
+        "es": "la mère",
+        "ar": "الأم"
+      },
+      {
+        "es": "le père",
+        "ar": "الأب"
+      },
+      {
+        "es": "le frère",
+        "ar": "الأخ"
+      },
+      {
+        "es": "la sœur",
+        "ar": "الأخت"
+      },
+      {
+        "es": "le fils",
+        "ar": "الابن"
+      },
+      {
+        "es": "la fille",
+        "ar": "الابنة"
+      },
+      {
+        "es": "la famille",
+        "ar": "العائلة"
+      },
+      {
+        "es": "le grand-père",
+        "ar": "الجد"
+      },
+      {
+        "es": "la grand-mère",
+        "ar": "الجدة"
+      },
+      {
+        "es": "l’ami",
+        "ar": "الصديق"
+      },
+      {
+        "es": "la maison",
+        "ar": "المنزل"
+      },
+      {
+        "es": "la chambre",
+        "ar": "الغرفة"
+      },
+      {
+        "es": "la cuisine",
+        "ar": "المطبخ"
+      },
+      {
+        "es": "la porte",
+        "ar": "الباب"
+      },
+      {
+        "es": "la fenêtre",
+        "ar": "النافذة"
+      },
+      {
+        "es": "la table",
+        "ar": "الطاولة"
+      },
+      {
+        "es": "la chaise",
+        "ar": "الكرسي"
+      },
+      {
+        "es": "le lit",
+        "ar": "السرير"
+      },
+      {
+        "es": "la clé",
+        "ar": "المفتاح"
+      },
+      {
+        "es": "la lampe",
+        "ar": "المصباح"
+      },
+      {
+        "es": "l’eau",
+        "ar": "الماء"
+      },
+      {
+        "es": "le pain",
+        "ar": "الخبز"
+      },
+      {
+        "es": "le lait",
+        "ar": "الحليب"
+      },
+      {
+        "es": "le thé",
+        "ar": "الشاي"
+      },
+      {
+        "es": "le café",
+        "ar": "القهوة"
+      },
+      {
+        "es": "le fromage",
+        "ar": "الجبن"
+      },
+      {
+        "es": "la pomme",
+        "ar": "التفاحة"
+      },
+      {
+        "es": "la soupe",
+        "ar": "الحساء"
+      },
+      {
+        "es": "le riz",
+        "ar": "الأرز"
+      },
+      {
+        "es": "l’œuf",
+        "ar": "البيضة"
+      },
+      {
+        "es": "la chemise",
+        "ar": "القميص"
+      },
+      {
+        "es": "le pantalon",
+        "ar": "البنطال"
+      },
+      {
+        "es": "la robe",
+        "ar": "الفستان"
+      },
+      {
+        "es": "la veste",
+        "ar": "السترة"
+      },
+      {
+        "es": "les chaussures",
+        "ar": "الأحذية"
+      },
+      {
+        "es": "le chapeau",
+        "ar": "القبعة"
+      },
+      {
+        "es": "le sac",
+        "ar": "الحقيبة"
+      },
+      {
+        "es": "les chaussettes",
+        "ar": "الجوارب"
+      },
+      {
+        "es": "la jupe",
+        "ar": "التنورة"
+      },
+      {
+        "es": "le manteau",
+        "ar": "المعطف"
+      },
+      {
+        "es": "la rue",
+        "ar": "الشارع"
+      },
+      {
+        "es": "la ville",
+        "ar": "المدينة"
+      },
+      {
+        "es": "le magasin",
+        "ar": "المتجر"
+      },
+      {
+        "es": "l’école",
+        "ar": "المدرسة"
+      },
+      {
+        "es": "la banque",
+        "ar": "البنك"
+      },
+      {
+        "es": "la pharmacie",
+        "ar": "الصيدلية"
+      },
+      {
+        "es": "le parc",
+        "ar": "الحديقة العامة"
+      },
+      {
+        "es": "le métro",
+        "ar": "المترو"
+      },
+      {
+        "es": "le bus",
+        "ar": "الحافلة"
+      },
+      {
+        "es": "le taxi",
+        "ar": "سيارة الأجرة"
+      },
+      {
+        "es": "aujourd’hui",
+        "ar": "اليوم"
+      },
+      {
+        "es": "demain",
+        "ar": "غداً"
+      },
+      {
+        "es": "hier",
+        "ar": "أمس"
+      },
+      {
+        "es": "le matin",
+        "ar": "الصباح"
+      },
+      {
+        "es": "le soir",
+        "ar": "المساء"
+      },
+      {
+        "es": "le jour",
+        "ar": "اليوم نهاراً"
+      },
+      {
+        "es": "la nuit",
+        "ar": "الليل"
+      },
+      {
+        "es": "l’heure",
+        "ar": "الساعة"
+      },
+      {
+        "es": "la semaine",
+        "ar": "الأسبوع"
+      },
+      {
+        "es": "le mois",
+        "ar": "الشهر"
+      },
+      {
+        "es": "être",
+        "ar": "يكون"
+      },
+      {
+        "es": "avoir",
+        "ar": "يمتلك"
+      },
+      {
+        "es": "aller",
+        "ar": "يذهب"
+      },
+      {
+        "es": "venir",
+        "ar": "يأتي"
+      },
+      {
+        "es": "faire",
+        "ar": "يفعل"
+      },
+      {
+        "es": "manger",
+        "ar": "يأكل"
+      },
+      {
+        "es": "boire",
+        "ar": "يشرب"
+      },
+      {
+        "es": "parler",
+        "ar": "يتحدث"
+      },
+      {
+        "es": "écouter",
+        "ar": "يستمع"
+      },
+      {
+        "es": "lire",
+        "ar": "يقرأ"
+      },
+      {
+        "es": "grand",
+        "ar": "كبير"
+      },
+      {
+        "es": "petit",
+        "ar": "صغير"
+      },
+      {
+        "es": "bon",
+        "ar": "جيد"
+      },
+      {
+        "es": "mauvais",
+        "ar": "سيئ"
+      },
+      {
+        "es": "chaud",
+        "ar": "حار"
+      },
+      {
+        "es": "froid",
+        "ar": "بارد"
+      },
+      {
+        "es": "nouveau",
+        "ar": "جديد"
+      },
+      {
+        "es": "vieux",
+        "ar": "قديم"
+      },
+      {
+        "es": "facile",
+        "ar": "سهل"
+      },
+      {
+        "es": "difficile",
+        "ar": "صعب"
+      },
+      {
+        "es": "le sport",
+        "ar": "الرياضة"
+      },
+      {
+        "es": "la musique",
+        "ar": "الموسيقى"
+      },
+      {
+        "es": "le film",
+        "ar": "الفيلم"
+      },
+      {
+        "es": "le livre",
+        "ar": "الكتاب"
+      },
+      {
+        "es": "la danse",
+        "ar": "الرقص"
+      },
+      {
+        "es": "le dessin",
+        "ar": "الرسم"
+      },
+      {
+        "es": "la natation",
+        "ar": "السباحة"
+      },
+      {
+        "es": "le football",
+        "ar": "كرة القدم"
+      },
+      {
+        "es": "la photo",
+        "ar": "الصورة"
+      },
+      {
+        "es": "le jeu",
+        "ar": "اللعبة"
+      }
+    ],
+    "convo": [
+      {
+        "topic": "التحيات",
+        "cue": "bonjour",
+        "ar": "صباح الخير أو مرحباً",
+        "prompt": "Salue ton voisin le matin."
+      },
+      {
+        "topic": "التحيات",
+        "cue": "bonsoir",
+        "ar": "مساء الخير",
+        "prompt": "Tu entres dans un magasin le soir. Salue le vendeur."
+      },
+      {
+        "topic": "التحيات",
+        "cue": "salut",
+        "ar": "أهلاً",
+        "prompt": "Salue un ami de manière familière."
+      },
+      {
+        "topic": "التحيات",
+        "cue": "au revoir",
+        "ar": "إلى اللقاء",
+        "prompt": "Prends congé de ton professeur."
+      },
+      {
+        "topic": "التحيات",
+        "cue": "merci",
+        "ar": "شكراً",
+        "prompt": "Remercie quelqu’un qui vient de t’aider."
+      },
+      {
+        "topic": "التحيات",
+        "cue": "s’il vous plaît",
+        "ar": "من فضلك",
+        "prompt": "Demande un verre d’eau poliment."
+      },
+      {
+        "topic": "التحيات",
+        "cue": "oui",
+        "ar": "نعم",
+        "prompt": "Accepte une invitation avec une réponse courte."
+      },
+      {
+        "topic": "التحيات",
+        "cue": "non",
+        "ar": "لا",
+        "prompt": "Refuse une proposition poliment."
+      },
+      {
+        "topic": "التحيات",
+        "cue": "pardon",
+        "ar": "عفواً",
+        "prompt": "Excuse-toi après avoir bousculé quelqu’un."
+      },
+      {
+        "topic": "التحيات",
+        "cue": "enchanté",
+        "ar": "تشرفت بمعرفتك",
+        "prompt": "Présente-toi à une nouvelle personne et dis que tu es ravi de la rencontrer."
+      },
+      {
+        "topic": "الأسرة",
+        "cue": "la mère",
+        "ar": "الأم",
+        "prompt": "Pose une question courte avec « la mère »."
+      },
+      {
+        "topic": "الأسرة",
+        "cue": "le père",
+        "ar": "الأب",
+        "prompt": "Imagine une conversation avec un ami et emploie « le père »."
+      },
+      {
+        "topic": "الأسرة",
+        "cue": "le frère",
+        "ar": "الأخ",
+        "prompt": "Donne un exemple de réponse courte contenant « le frère »."
+      },
+      {
+        "topic": "الأسرة",
+        "cue": "la sœur",
+        "ar": "الأخت",
+        "prompt": "Dans une situation de la vie quotidienne, utilise « la sœur » dans un mini-dialogue."
+      },
+      {
+        "topic": "الأسرة",
+        "cue": "le fils",
+        "ar": "الابن",
+        "prompt": "Dis une phrase à voix haute avec « le fils », puis imagine la réponse de ton interlocuteur."
+      },
+      {
+        "topic": "الأسرة",
+        "cue": "la fille",
+        "ar": "الابنة",
+        "prompt": "Fais une courte conversation de deux répliques en employant « la fille »."
+      },
+      {
+        "topic": "الأسرة",
+        "cue": "la famille",
+        "ar": "العائلة",
+        "prompt": "Imagine que tu parles à un nouveau camarade : utilise « la famille »."
+      },
+      {
+        "topic": "الأسرة",
+        "cue": "le grand-père",
+        "ar": "الجد",
+        "prompt": "Construis une question ou une réponse simple avec « le grand-père »."
+      },
+      {
+        "topic": "الأسرة",
+        "cue": "la grand-mère",
+        "ar": "الجدة",
+        "prompt": "Présente une situation simple où tu peux dire « la grand-mère »."
+      },
+      {
+        "topic": "الأسرة",
+        "cue": "l’ami",
+        "ar": "الصديق",
+        "prompt": "Utilise « l’ami » dans une phrase très simple."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "la maison",
+        "ar": "المنزل",
+        "prompt": "Imagine une conversation avec un ami et emploie « la maison »."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "la chambre",
+        "ar": "الغرفة",
+        "prompt": "Donne un exemple de réponse courte contenant « la chambre »."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "la cuisine",
+        "ar": "المطبخ",
+        "prompt": "Dans une situation de la vie quotidienne, utilise « la cuisine » dans un mini-dialogue."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "la porte",
+        "ar": "الباب",
+        "prompt": "Dis une phrase à voix haute avec « la porte », puis imagine la réponse de ton interlocuteur."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "la fenêtre",
+        "ar": "النافذة",
+        "prompt": "Fais une courte conversation de deux répliques en employant « la fenêtre »."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "la table",
+        "ar": "الطاولة",
+        "prompt": "Imagine que tu parles à un nouveau camarade : utilise « la table »."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "la chaise",
+        "ar": "الكرسي",
+        "prompt": "Construis une question ou une réponse simple avec « la chaise »."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "le lit",
+        "ar": "السرير",
+        "prompt": "Présente une situation simple où tu peux dire « le lit »."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "la clé",
+        "ar": "المفتاح",
+        "prompt": "Utilise « la clé » dans une phrase très simple."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "la lampe",
+        "ar": "المصباح",
+        "prompt": "Pose une question courte avec « la lampe »."
+      },
+      {
+        "topic": "الطعام",
+        "cue": "l’eau",
+        "ar": "الماء",
+        "prompt": "Donne un exemple de réponse courte contenant « l’eau »."
+      },
+      {
+        "topic": "الطعام",
+        "cue": "le pain",
+        "ar": "الخبز",
+        "prompt": "Dans une situation de la vie quotidienne, utilise « le pain » dans un mini-dialogue."
+      },
+      {
+        "topic": "الطعام",
+        "cue": "le lait",
+        "ar": "الحليب",
+        "prompt": "Dis une phrase à voix haute avec « le lait », puis imagine la réponse de ton interlocuteur."
+      },
+      {
+        "topic": "الطعام",
+        "cue": "le thé",
+        "ar": "الشاي",
+        "prompt": "Fais une courte conversation de deux répliques en employant « le thé »."
+      },
+      {
+        "topic": "الطعام",
+        "cue": "le café",
+        "ar": "القهوة",
+        "prompt": "Imagine que tu parles à un nouveau camarade : utilise « le café »."
+      },
+      {
+        "topic": "الطعام",
+        "cue": "le fromage",
+        "ar": "الجبن",
+        "prompt": "Construis une question ou une réponse simple avec « le fromage »."
+      },
+      {
+        "topic": "الطعام",
+        "cue": "la pomme",
+        "ar": "التفاحة",
+        "prompt": "Présente une situation simple où tu peux dire « la pomme »."
+      },
+      {
+        "topic": "الطعام",
+        "cue": "la soupe",
+        "ar": "الحساء",
+        "prompt": "Utilise « la soupe » dans une phrase très simple."
+      },
+      {
+        "topic": "الطعام",
+        "cue": "le riz",
+        "ar": "الأرز",
+        "prompt": "Pose une question courte avec « le riz »."
+      },
+      {
+        "topic": "الطعام",
+        "cue": "l’œuf",
+        "ar": "البيضة",
+        "prompt": "Imagine une conversation avec un ami et emploie « l’œuf »."
+      },
+      {
+        "topic": "الملابس",
+        "cue": "la chemise",
+        "ar": "القميص",
+        "prompt": "Dans une situation de la vie quotidienne, utilise « la chemise » dans un mini-dialogue."
+      },
+      {
+        "topic": "الملابس",
+        "cue": "le pantalon",
+        "ar": "البنطال",
+        "prompt": "Dis une phrase à voix haute avec « le pantalon », puis imagine la réponse de ton interlocuteur."
+      },
+      {
+        "topic": "الملابس",
+        "cue": "la robe",
+        "ar": "الفستان",
+        "prompt": "Fais une courte conversation de deux répliques en employant « la robe »."
+      },
+      {
+        "topic": "الملابس",
+        "cue": "la veste",
+        "ar": "السترة",
+        "prompt": "Imagine que tu parles à un nouveau camarade : utilise « la veste »."
+      },
+      {
+        "topic": "الملابس",
+        "cue": "les chaussures",
+        "ar": "الأحذية",
+        "prompt": "Construis une question ou une réponse simple avec « les chaussures »."
+      },
+      {
+        "topic": "الملابس",
+        "cue": "le chapeau",
+        "ar": "القبعة",
+        "prompt": "Présente une situation simple où tu peux dire « le chapeau »."
+      },
+      {
+        "topic": "الملابس",
+        "cue": "le sac",
+        "ar": "الحقيبة",
+        "prompt": "Utilise « le sac » dans une phrase très simple."
+      },
+      {
+        "topic": "الملابس",
+        "cue": "les chaussettes",
+        "ar": "الجوارب",
+        "prompt": "Pose une question courte avec « les chaussettes »."
+      },
+      {
+        "topic": "الملابس",
+        "cue": "la jupe",
+        "ar": "التنورة",
+        "prompt": "Imagine une conversation avec un ami et emploie « la jupe »."
+      },
+      {
+        "topic": "الملابس",
+        "cue": "le manteau",
+        "ar": "المعطف",
+        "prompt": "Donne un exemple de réponse courte contenant « le manteau »."
+      },
+      {
+        "topic": "المدينة",
+        "cue": "la rue",
+        "ar": "الشارع",
+        "prompt": "Dis une phrase à voix haute avec « la rue », puis imagine la réponse de ton interlocuteur."
+      },
+      {
+        "topic": "المدينة",
+        "cue": "la ville",
+        "ar": "المدينة",
+        "prompt": "Fais une courte conversation de deux répliques en employant « la ville »."
+      },
+      {
+        "topic": "المدينة",
+        "cue": "le magasin",
+        "ar": "المتجر",
+        "prompt": "Imagine que tu parles à un nouveau camarade : utilise « le magasin »."
+      },
+      {
+        "topic": "المدينة",
+        "cue": "l’école",
+        "ar": "المدرسة",
+        "prompt": "Construis une question ou une réponse simple avec « l’école »."
+      },
+      {
+        "topic": "المدينة",
+        "cue": "la banque",
+        "ar": "البنك",
+        "prompt": "Présente une situation simple où tu peux dire « la banque »."
+      },
+      {
+        "topic": "المدينة",
+        "cue": "la pharmacie",
+        "ar": "الصيدلية",
+        "prompt": "Utilise « la pharmacie » dans une phrase très simple."
+      },
+      {
+        "topic": "المدينة",
+        "cue": "le parc",
+        "ar": "الحديقة العامة",
+        "prompt": "Pose une question courte avec « le parc »."
+      },
+      {
+        "topic": "المدينة",
+        "cue": "le métro",
+        "ar": "المترو",
+        "prompt": "Imagine une conversation avec un ami et emploie « le métro »."
+      },
+      {
+        "topic": "المدينة",
+        "cue": "le bus",
+        "ar": "الحافلة",
+        "prompt": "Donne un exemple de réponse courte contenant « le bus »."
+      },
+      {
+        "topic": "المدينة",
+        "cue": "le taxi",
+        "ar": "سيارة الأجرة",
+        "prompt": "Dans une situation de la vie quotidienne, utilise « le taxi » dans un mini-dialogue."
+      },
+      {
+        "topic": "الوقت",
+        "cue": "aujourd’hui",
+        "ar": "اليوم",
+        "prompt": "Fais une courte conversation de deux répliques en employant « aujourd’hui »."
+      },
+      {
+        "topic": "الوقت",
+        "cue": "demain",
+        "ar": "غداً",
+        "prompt": "Imagine que tu parles à un nouveau camarade : utilise « demain »."
+      },
+      {
+        "topic": "الوقت",
+        "cue": "hier",
+        "ar": "أمس",
+        "prompt": "Construis une question ou une réponse simple avec « hier »."
+      },
+      {
+        "topic": "الوقت",
+        "cue": "le matin",
+        "ar": "الصباح",
+        "prompt": "Présente une situation simple où tu peux dire « le matin »."
+      },
+      {
+        "topic": "الوقت",
+        "cue": "le soir",
+        "ar": "المساء",
+        "prompt": "Utilise « le soir » dans une phrase très simple."
+      },
+      {
+        "topic": "الوقت",
+        "cue": "le jour",
+        "ar": "اليوم نهاراً",
+        "prompt": "Pose une question courte avec « le jour »."
+      },
+      {
+        "topic": "الوقت",
+        "cue": "la nuit",
+        "ar": "الليل",
+        "prompt": "Imagine une conversation avec un ami et emploie « la nuit »."
+      },
+      {
+        "topic": "الوقت",
+        "cue": "l’heure",
+        "ar": "الساعة",
+        "prompt": "Donne un exemple de réponse courte contenant « l’heure »."
+      },
+      {
+        "topic": "الوقت",
+        "cue": "la semaine",
+        "ar": "الأسبوع",
+        "prompt": "Dans une situation de la vie quotidienne, utilise « la semaine » dans un mini-dialogue."
+      },
+      {
+        "topic": "الوقت",
+        "cue": "le mois",
+        "ar": "الشهر",
+        "prompt": "Dis une phrase à voix haute avec « le mois », puis imagine la réponse de ton interlocuteur."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "être",
+        "ar": "يكون",
+        "prompt": "Imagine que tu parles à un nouveau camarade : utilise « être »."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "avoir",
+        "ar": "يمتلك",
+        "prompt": "Construis une question ou une réponse simple avec « avoir »."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "aller",
+        "ar": "يذهب",
+        "prompt": "Présente une situation simple où tu peux dire « aller »."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "venir",
+        "ar": "يأتي",
+        "prompt": "Utilise « venir » dans une phrase très simple."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "faire",
+        "ar": "يفعل",
+        "prompt": "Pose une question courte avec « faire »."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "manger",
+        "ar": "يأكل",
+        "prompt": "Imagine une conversation avec un ami et emploie « manger »."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "boire",
+        "ar": "يشرب",
+        "prompt": "Donne un exemple de réponse courte contenant « boire »."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "parler",
+        "ar": "يتحدث",
+        "prompt": "Dans une situation de la vie quotidienne, utilise « parler » dans un mini-dialogue."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "écouter",
+        "ar": "يستمع",
+        "prompt": "Dis une phrase à voix haute avec « écouter », puis imagine la réponse de ton interlocuteur."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "lire",
+        "ar": "يقرأ",
+        "prompt": "Fais une courte conversation de deux répliques en employant « lire »."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "grand",
+        "ar": "كبير",
+        "prompt": "Construis une question ou une réponse simple avec « grand »."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "petit",
+        "ar": "صغير",
+        "prompt": "Présente une situation simple où tu peux dire « petit »."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "bon",
+        "ar": "جيد",
+        "prompt": "Utilise « bon » dans une phrase très simple."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "mauvais",
+        "ar": "سيئ",
+        "prompt": "Pose une question courte avec « mauvais »."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "chaud",
+        "ar": "حار",
+        "prompt": "Imagine une conversation avec un ami et emploie « chaud »."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "froid",
+        "ar": "بارد",
+        "prompt": "Donne un exemple de réponse courte contenant « froid »."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "nouveau",
+        "ar": "جديد",
+        "prompt": "Dans une situation de la vie quotidienne, utilise « nouveau » dans un mini-dialogue."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "vieux",
+        "ar": "قديم",
+        "prompt": "Dis une phrase à voix haute avec « vieux », puis imagine la réponse de ton interlocuteur."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "facile",
+        "ar": "سهل",
+        "prompt": "Fais une courte conversation de deux répliques en employant « facile »."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "difficile",
+        "ar": "صعب",
+        "prompt": "Imagine que tu parles à un nouveau camarade : utilise « difficile »."
+      },
+      {
+        "topic": "الهوايات",
+        "cue": "le sport",
+        "ar": "الرياضة",
+        "prompt": "Présente une situation simple où tu peux dire « le sport »."
+      },
+      {
+        "topic": "الهوايات",
+        "cue": "la musique",
+        "ar": "الموسيقى",
+        "prompt": "Utilise « la musique » dans une phrase très simple."
+      },
+      {
+        "topic": "الهوايات",
+        "cue": "le film",
+        "ar": "الفيلم",
+        "prompt": "Pose une question courte avec « le film »."
+      },
+      {
+        "topic": "الهوايات",
+        "cue": "le livre",
+        "ar": "الكتاب",
+        "prompt": "Imagine une conversation avec un ami et emploie « le livre »."
+      },
+      {
+        "topic": "الهوايات",
+        "cue": "la danse",
+        "ar": "الرقص",
+        "prompt": "Donne un exemple de réponse courte contenant « la danse »."
+      },
+      {
+        "topic": "الهوايات",
+        "cue": "le dessin",
+        "ar": "الرسم",
+        "prompt": "Dans une situation de la vie quotidienne, utilise « le dessin » dans un mini-dialogue."
+      },
+      {
+        "topic": "الهوايات",
+        "cue": "la natation",
+        "ar": "السباحة",
+        "prompt": "Dis une phrase à voix haute avec « la natation », puis imagine la réponse de ton interlocuteur."
+      },
+      {
+        "topic": "الهوايات",
+        "cue": "le football",
+        "ar": "كرة القدم",
+        "prompt": "Fais une courte conversation de deux répliques en employant « le football »."
+      },
+      {
+        "topic": "الهوايات",
+        "cue": "la photo",
+        "ar": "الصورة",
+        "prompt": "Imagine que tu parles à un nouveau camarade : utilise « la photo »."
+      },
+      {
+        "topic": "الهوايات",
+        "cue": "le jeu",
+        "ar": "اللعبة",
+        "prompt": "Construis une question ou une réponse simple avec « le jeu »."
+      }
+    ]
+  },
+  "A2": {
+    "vocab": [
+      {
+        "es": "le billet",
+        "ar": "التذكرة"
+      },
+      {
+        "es": "le passeport",
+        "ar": "جواز السفر"
+      },
+      {
+        "es": "la valise",
+        "ar": "حقيبة السفر"
+      },
+      {
+        "es": "le départ",
+        "ar": "المغادرة"
+      },
+      {
+        "es": "l’arrivée",
+        "ar": "الوصول"
+      },
+      {
+        "es": "la gare",
+        "ar": "المحطة"
+      },
+      {
+        "es": "l’aéroport",
+        "ar": "المطار"
+      },
+      {
+        "es": "le quai",
+        "ar": "رصيف المحطة"
+      },
+      {
+        "es": "le retard",
+        "ar": "التأخير"
+      },
+      {
+        "es": "la réservation",
+        "ar": "الحجز"
+      },
+      {
+        "es": "la réception",
+        "ar": "الاستقبال"
+      },
+      {
+        "es": "l’ascenseur",
+        "ar": "المصعد"
+      },
+      {
+        "es": "le séjour",
+        "ar": "الإقامة"
+      },
+      {
+        "es": "la chambre double",
+        "ar": "غرفة مزدوجة"
+      },
+      {
+        "es": "le petit-déjeuner",
+        "ar": "الإفطار"
+      },
+      {
+        "es": "la douche",
+        "ar": "الدش"
+      },
+      {
+        "es": "la serviette",
+        "ar": "المنشفة"
+      },
+      {
+        "es": "le balcon",
+        "ar": "الشرفة"
+      },
+      {
+        "es": "la facture",
+        "ar": "الفاتورة"
+      },
+      {
+        "es": "la climatisation",
+        "ar": "تكييف الهواء"
+      },
+      {
+        "es": "le médecin",
+        "ar": "الطبيب"
+      },
+      {
+        "es": "la fièvre",
+        "ar": "الحمى"
+      },
+      {
+        "es": "la toux",
+        "ar": "السعال"
+      },
+      {
+        "es": "le rhume",
+        "ar": "الزكام"
+      },
+      {
+        "es": "la douleur",
+        "ar": "الألم"
+      },
+      {
+        "es": "le médicament",
+        "ar": "الدواء"
+      },
+      {
+        "es": "l’ordonnance",
+        "ar": "الوصفة الطبية"
+      },
+      {
+        "es": "le rendez-vous",
+        "ar": "الموعد"
+      },
+      {
+        "es": "la fatigue",
+        "ar": "الإرهاق"
+      },
+      {
+        "es": "le repos",
+        "ar": "الراحة"
+      },
+      {
+        "es": "le menu",
+        "ar": "قائمة الطعام"
+      },
+      {
+        "es": "l’entrée",
+        "ar": "المقبلات"
+      },
+      {
+        "es": "le plat principal",
+        "ar": "الطبق الرئيسي"
+      },
+      {
+        "es": "le dessert",
+        "ar": "التحلية"
+      },
+      {
+        "es": "l’addition",
+        "ar": "الحساب"
+      },
+      {
+        "es": "le serveur",
+        "ar": "النادل"
+      },
+      {
+        "es": "la fourchette",
+        "ar": "الشوكة"
+      },
+      {
+        "es": "le couteau",
+        "ar": "السكين"
+      },
+      {
+        "es": "la cuillère",
+        "ar": "الملعقة"
+      },
+      {
+        "es": "le pourboire",
+        "ar": "البقشيش"
+      },
+      {
+        "es": "la taille",
+        "ar": "المقاس"
+      },
+      {
+        "es": "la pointure",
+        "ar": "مقاس الحذاء"
+      },
+      {
+        "es": "la caisse",
+        "ar": "صندوق الدفع"
+      },
+      {
+        "es": "la réduction",
+        "ar": "التخفيض"
+      },
+      {
+        "es": "la monnaie",
+        "ar": "الفكة"
+      },
+      {
+        "es": "le reçu",
+        "ar": "الإيصال"
+      },
+      {
+        "es": "le remboursement",
+        "ar": "استرداد المال"
+      },
+      {
+        "es": "essayer",
+        "ar": "يجرّب"
+      },
+      {
+        "es": "échanger",
+        "ar": "يستبدل"
+      },
+      {
+        "es": "coûter",
+        "ar": "يكلّف"
+      },
+      {
+        "es": "le soleil",
+        "ar": "الشمس"
+      },
+      {
+        "es": "la pluie",
+        "ar": "المطر"
+      },
+      {
+        "es": "la neige",
+        "ar": "الثلج"
+      },
+      {
+        "es": "le vent",
+        "ar": "الرياح"
+      },
+      {
+        "es": "le nuage",
+        "ar": "السحابة"
+      },
+      {
+        "es": "l’orage",
+        "ar": "العاصفة الرعدية"
+      },
+      {
+        "es": "la température",
+        "ar": "درجة الحرارة"
+      },
+      {
+        "es": "le printemps",
+        "ar": "الربيع"
+      },
+      {
+        "es": "l’été",
+        "ar": "الصيف"
+      },
+      {
+        "es": "l’automne",
+        "ar": "الخريف"
+      },
+      {
+        "es": "le métier",
+        "ar": "المهنة"
+      },
+      {
+        "es": "le bureau",
+        "ar": "المكتب"
+      },
+      {
+        "es": "le collègue",
+        "ar": "الزميل"
+      },
+      {
+        "es": "le salaire",
+        "ar": "الراتب"
+      },
+      {
+        "es": "le patron",
+        "ar": "رب العمل"
+      },
+      {
+        "es": "la réunion",
+        "ar": "الاجتماع"
+      },
+      {
+        "es": "le congé",
+        "ar": "الإجازة"
+      },
+      {
+        "es": "l’horaire",
+        "ar": "جدول المواعيد"
+      },
+      {
+        "es": "le client",
+        "ar": "العميل"
+      },
+      {
+        "es": "le contrat",
+        "ar": "العقد"
+      },
+      {
+        "es": "le cours",
+        "ar": "الدرس"
+      },
+      {
+        "es": "l’exercice",
+        "ar": "التمرين"
+      },
+      {
+        "es": "le devoir",
+        "ar": "الواجب"
+      },
+      {
+        "es": "la note",
+        "ar": "الدرجة"
+      },
+      {
+        "es": "l’examen",
+        "ar": "الامتحان"
+      },
+      {
+        "es": "le cahier",
+        "ar": "الدفتر"
+      },
+      {
+        "es": "le dictionnaire",
+        "ar": "القاموس"
+      },
+      {
+        "es": "la leçon",
+        "ar": "الحصة"
+      },
+      {
+        "es": "la règle",
+        "ar": "القاعدة"
+      },
+      {
+        "es": "la bibliothèque",
+        "ar": "المكتبة"
+      },
+      {
+        "es": "le message",
+        "ar": "الرسالة"
+      },
+      {
+        "es": "l’adresse",
+        "ar": "العنوان"
+      },
+      {
+        "es": "le numéro",
+        "ar": "الرقم"
+      },
+      {
+        "es": "le téléphone",
+        "ar": "الهاتف"
+      },
+      {
+        "es": "le courriel",
+        "ar": "البريد الإلكتروني"
+      },
+      {
+        "es": "le mot de passe",
+        "ar": "كلمة المرور"
+      },
+      {
+        "es": "le réseau",
+        "ar": "الشبكة"
+      },
+      {
+        "es": "appeler",
+        "ar": "يتصل"
+      },
+      {
+        "es": "envoyer",
+        "ar": "يرسل"
+      },
+      {
+        "es": "répondre",
+        "ar": "يجيب"
+      },
+      {
+        "es": "heureux",
+        "ar": "سعيد"
+      },
+      {
+        "es": "triste",
+        "ar": "حزين"
+      },
+      {
+        "es": "inquiet",
+        "ar": "قلق"
+      },
+      {
+        "es": "surpris",
+        "ar": "متفاجئ"
+      },
+      {
+        "es": "fier",
+        "ar": "فخور"
+      },
+      {
+        "es": "timide",
+        "ar": "خجول"
+      },
+      {
+        "es": "content",
+        "ar": "مسرور"
+      },
+      {
+        "es": "déçu",
+        "ar": "محبط"
+      },
+      {
+        "es": "calme",
+        "ar": "هادئ"
+      },
+      {
+        "es": "pressé",
+        "ar": "مستعجل"
+      }
+    ],
+    "convo": [
+      {
+        "topic": "السفر",
+        "cue": "le billet",
+        "ar": "التذكرة",
+        "prompt": "Raconte une petite expérience liée à « le billet »."
+      },
+      {
+        "topic": "السفر",
+        "cue": "le passeport",
+        "ar": "جواز السفر",
+        "prompt": "Imagine un échange pratique dans lequel tu utilises « le passeport »."
+      },
+      {
+        "topic": "السفر",
+        "cue": "la valise",
+        "ar": "حقيبة السفر",
+        "prompt": "Pose deux questions à un interlocuteur au sujet de « la valise »."
+      },
+      {
+        "topic": "السفر",
+        "cue": "le départ",
+        "ar": "المغادرة",
+        "prompt": "Explique ce que tu ferais dans une situation liée à « le départ »."
+      },
+      {
+        "topic": "السفر",
+        "cue": "l’arrivée",
+        "ar": "الوصول",
+        "prompt": "Prépare un court dialogue pour demander un renseignement en utilisant « l’arrivée »."
+      },
+      {
+        "topic": "السفر",
+        "cue": "la gare",
+        "ar": "المحطة",
+        "prompt": "Décris une situation passée et emploie « la gare »."
+      },
+      {
+        "topic": "السفر",
+        "cue": "l’aéroport",
+        "ar": "المطار",
+        "prompt": "Propose un plan pour demain en utilisant « l’aéroport »."
+      },
+      {
+        "topic": "السفر",
+        "cue": "le quai",
+        "ar": "رصيف المحطة",
+        "prompt": "Demande poliment une précision au sujet de « le quai »."
+      },
+      {
+        "topic": "السفر",
+        "cue": "le retard",
+        "ar": "التأخير",
+        "prompt": "Donne un exemple de conversation avec « le retard », puis précise un détail."
+      },
+      {
+        "topic": "السفر",
+        "cue": "la réservation",
+        "ar": "الحجز",
+        "prompt": "Imagine un malentendu et clarifie-le en utilisant « la réservation »."
+      },
+      {
+        "topic": "الإقامة",
+        "cue": "la réception",
+        "ar": "الاستقبال",
+        "prompt": "Imagine un échange pratique dans lequel tu utilises « la réception »."
+      },
+      {
+        "topic": "الإقامة",
+        "cue": "l’ascenseur",
+        "ar": "المصعد",
+        "prompt": "Pose deux questions à un interlocuteur au sujet de « l’ascenseur »."
+      },
+      {
+        "topic": "الإقامة",
+        "cue": "le séjour",
+        "ar": "الإقامة",
+        "prompt": "Explique ce que tu ferais dans une situation liée à « le séjour »."
+      },
+      {
+        "topic": "الإقامة",
+        "cue": "la chambre double",
+        "ar": "غرفة مزدوجة",
+        "prompt": "Prépare un court dialogue pour demander un renseignement en utilisant « la chambre double »."
+      },
+      {
+        "topic": "الإقامة",
+        "cue": "le petit-déjeuner",
+        "ar": "الإفطار",
+        "prompt": "Décris une situation passée et emploie « le petit-déjeuner »."
+      },
+      {
+        "topic": "الإقامة",
+        "cue": "la douche",
+        "ar": "الدش",
+        "prompt": "Propose un plan pour demain en utilisant « la douche »."
+      },
+      {
+        "topic": "الإقامة",
+        "cue": "la serviette",
+        "ar": "المنشفة",
+        "prompt": "Demande poliment une précision au sujet de « la serviette »."
+      },
+      {
+        "topic": "الإقامة",
+        "cue": "le balcon",
+        "ar": "الشرفة",
+        "prompt": "Donne un exemple de conversation avec « le balcon », puis précise un détail."
+      },
+      {
+        "topic": "الإقامة",
+        "cue": "la facture",
+        "ar": "الفاتورة",
+        "prompt": "Imagine un malentendu et clarifie-le en utilisant « la facture »."
+      },
+      {
+        "topic": "الإقامة",
+        "cue": "la climatisation",
+        "ar": "تكييف الهواء",
+        "prompt": "Raconte une petite expérience liée à « la climatisation »."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "le médecin",
+        "ar": "الطبيب",
+        "prompt": "Pose deux questions à un interlocuteur au sujet de « le médecin »."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "la fièvre",
+        "ar": "الحمى",
+        "prompt": "Explique ce que tu ferais dans une situation liée à « la fièvre »."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "la toux",
+        "ar": "السعال",
+        "prompt": "Prépare un court dialogue pour demander un renseignement en utilisant « la toux »."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "le rhume",
+        "ar": "الزكام",
+        "prompt": "Décris une situation passée et emploie « le rhume »."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "la douleur",
+        "ar": "الألم",
+        "prompt": "Propose un plan pour demain en utilisant « la douleur »."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "le médicament",
+        "ar": "الدواء",
+        "prompt": "Demande poliment une précision au sujet de « le médicament »."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "l’ordonnance",
+        "ar": "الوصفة الطبية",
+        "prompt": "Donne un exemple de conversation avec « l’ordonnance », puis précise un détail."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "le rendez-vous",
+        "ar": "الموعد",
+        "prompt": "Imagine un malentendu et clarifie-le en utilisant « le rendez-vous »."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "la fatigue",
+        "ar": "الإرهاق",
+        "prompt": "Raconte une petite expérience liée à « la fatigue »."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "le repos",
+        "ar": "الراحة",
+        "prompt": "Imagine un échange pratique dans lequel tu utilises « le repos »."
+      },
+      {
+        "topic": "المطعم",
+        "cue": "le menu",
+        "ar": "قائمة الطعام",
+        "prompt": "Explique ce que tu ferais dans une situation liée à « le menu »."
+      },
+      {
+        "topic": "المطعم",
+        "cue": "l’entrée",
+        "ar": "المقبلات",
+        "prompt": "Prépare un court dialogue pour demander un renseignement en utilisant « l’entrée »."
+      },
+      {
+        "topic": "المطعم",
+        "cue": "le plat principal",
+        "ar": "الطبق الرئيسي",
+        "prompt": "Décris une situation passée et emploie « le plat principal »."
+      },
+      {
+        "topic": "المطعم",
+        "cue": "le dessert",
+        "ar": "التحلية",
+        "prompt": "Propose un plan pour demain en utilisant « le dessert »."
+      },
+      {
+        "topic": "المطعم",
+        "cue": "l’addition",
+        "ar": "الحساب",
+        "prompt": "Demande poliment une précision au sujet de « l’addition »."
+      },
+      {
+        "topic": "المطعم",
+        "cue": "le serveur",
+        "ar": "النادل",
+        "prompt": "Donne un exemple de conversation avec « le serveur », puis précise un détail."
+      },
+      {
+        "topic": "المطعم",
+        "cue": "la fourchette",
+        "ar": "الشوكة",
+        "prompt": "Imagine un malentendu et clarifie-le en utilisant « la fourchette »."
+      },
+      {
+        "topic": "المطعم",
+        "cue": "le couteau",
+        "ar": "السكين",
+        "prompt": "Raconte une petite expérience liée à « le couteau »."
+      },
+      {
+        "topic": "المطعم",
+        "cue": "la cuillère",
+        "ar": "الملعقة",
+        "prompt": "Imagine un échange pratique dans lequel tu utilises « la cuillère »."
+      },
+      {
+        "topic": "المطعم",
+        "cue": "le pourboire",
+        "ar": "البقشيش",
+        "prompt": "Pose deux questions à un interlocuteur au sujet de « le pourboire »."
+      },
+      {
+        "topic": "التسوق",
+        "cue": "la taille",
+        "ar": "المقاس",
+        "prompt": "Prépare un court dialogue pour demander un renseignement en utilisant « la taille »."
+      },
+      {
+        "topic": "التسوق",
+        "cue": "la pointure",
+        "ar": "مقاس الحذاء",
+        "prompt": "Décris une situation passée et emploie « la pointure »."
+      },
+      {
+        "topic": "التسوق",
+        "cue": "la caisse",
+        "ar": "صندوق الدفع",
+        "prompt": "Propose un plan pour demain en utilisant « la caisse »."
+      },
+      {
+        "topic": "التسوق",
+        "cue": "la réduction",
+        "ar": "التخفيض",
+        "prompt": "Demande poliment une précision au sujet de « la réduction »."
+      },
+      {
+        "topic": "التسوق",
+        "cue": "la monnaie",
+        "ar": "الفكة",
+        "prompt": "Donne un exemple de conversation avec « la monnaie », puis précise un détail."
+      },
+      {
+        "topic": "التسوق",
+        "cue": "le reçu",
+        "ar": "الإيصال",
+        "prompt": "Imagine un malentendu et clarifie-le en utilisant « le reçu »."
+      },
+      {
+        "topic": "التسوق",
+        "cue": "le remboursement",
+        "ar": "استرداد المال",
+        "prompt": "Raconte une petite expérience liée à « le remboursement »."
+      },
+      {
+        "topic": "التسوق",
+        "cue": "essayer",
+        "ar": "يجرّب",
+        "prompt": "Imagine un échange pratique dans lequel tu utilises « essayer »."
+      },
+      {
+        "topic": "التسوق",
+        "cue": "échanger",
+        "ar": "يستبدل",
+        "prompt": "Pose deux questions à un interlocuteur au sujet de « échanger »."
+      },
+      {
+        "topic": "التسوق",
+        "cue": "coûter",
+        "ar": "يكلّف",
+        "prompt": "Explique ce que tu ferais dans une situation liée à « coûter »."
+      },
+      {
+        "topic": "الطقس",
+        "cue": "le soleil",
+        "ar": "الشمس",
+        "prompt": "Décris une situation passée et emploie « le soleil »."
+      },
+      {
+        "topic": "الطقس",
+        "cue": "la pluie",
+        "ar": "المطر",
+        "prompt": "Propose un plan pour demain en utilisant « la pluie »."
+      },
+      {
+        "topic": "الطقس",
+        "cue": "la neige",
+        "ar": "الثلج",
+        "prompt": "Demande poliment une précision au sujet de « la neige »."
+      },
+      {
+        "topic": "الطقس",
+        "cue": "le vent",
+        "ar": "الرياح",
+        "prompt": "Donne un exemple de conversation avec « le vent », puis précise un détail."
+      },
+      {
+        "topic": "الطقس",
+        "cue": "le nuage",
+        "ar": "السحابة",
+        "prompt": "Imagine un malentendu et clarifie-le en utilisant « le nuage »."
+      },
+      {
+        "topic": "الطقس",
+        "cue": "l’orage",
+        "ar": "العاصفة الرعدية",
+        "prompt": "Raconte une petite expérience liée à « l’orage »."
+      },
+      {
+        "topic": "الطقس",
+        "cue": "la température",
+        "ar": "درجة الحرارة",
+        "prompt": "Imagine un échange pratique dans lequel tu utilises « la température »."
+      },
+      {
+        "topic": "الطقس",
+        "cue": "le printemps",
+        "ar": "الربيع",
+        "prompt": "Pose deux questions à un interlocuteur au sujet de « le printemps »."
+      },
+      {
+        "topic": "الطقس",
+        "cue": "l’été",
+        "ar": "الصيف",
+        "prompt": "Explique ce que tu ferais dans une situation liée à « l’été »."
+      },
+      {
+        "topic": "الطقس",
+        "cue": "l’automne",
+        "ar": "الخريف",
+        "prompt": "Prépare un court dialogue pour demander un renseignement en utilisant « l’automne »."
+      },
+      {
+        "topic": "العمل",
+        "cue": "le métier",
+        "ar": "المهنة",
+        "prompt": "Propose un plan pour demain en utilisant « le métier »."
+      },
+      {
+        "topic": "العمل",
+        "cue": "le bureau",
+        "ar": "المكتب",
+        "prompt": "Demande poliment une précision au sujet de « le bureau »."
+      },
+      {
+        "topic": "العمل",
+        "cue": "le collègue",
+        "ar": "الزميل",
+        "prompt": "Donne un exemple de conversation avec « le collègue », puis précise un détail."
+      },
+      {
+        "topic": "العمل",
+        "cue": "le salaire",
+        "ar": "الراتب",
+        "prompt": "Imagine un malentendu et clarifie-le en utilisant « le salaire »."
+      },
+      {
+        "topic": "العمل",
+        "cue": "le patron",
+        "ar": "رب العمل",
+        "prompt": "Raconte une petite expérience liée à « le patron »."
+      },
+      {
+        "topic": "العمل",
+        "cue": "la réunion",
+        "ar": "الاجتماع",
+        "prompt": "Imagine un échange pratique dans lequel tu utilises « la réunion »."
+      },
+      {
+        "topic": "العمل",
+        "cue": "le congé",
+        "ar": "الإجازة",
+        "prompt": "Pose deux questions à un interlocuteur au sujet de « le congé »."
+      },
+      {
+        "topic": "العمل",
+        "cue": "l’horaire",
+        "ar": "جدول المواعيد",
+        "prompt": "Explique ce que tu ferais dans une situation liée à « l’horaire »."
+      },
+      {
+        "topic": "العمل",
+        "cue": "le client",
+        "ar": "العميل",
+        "prompt": "Prépare un court dialogue pour demander un renseignement en utilisant « le client »."
+      },
+      {
+        "topic": "العمل",
+        "cue": "le contrat",
+        "ar": "العقد",
+        "prompt": "Décris une situation passée et emploie « le contrat »."
+      },
+      {
+        "topic": "الدراسة",
+        "cue": "le cours",
+        "ar": "الدرس",
+        "prompt": "Demande poliment une précision au sujet de « le cours »."
+      },
+      {
+        "topic": "الدراسة",
+        "cue": "l’exercice",
+        "ar": "التمرين",
+        "prompt": "Donne un exemple de conversation avec « l’exercice », puis précise un détail."
+      },
+      {
+        "topic": "الدراسة",
+        "cue": "le devoir",
+        "ar": "الواجب",
+        "prompt": "Imagine un malentendu et clarifie-le en utilisant « le devoir »."
+      },
+      {
+        "topic": "الدراسة",
+        "cue": "la note",
+        "ar": "الدرجة",
+        "prompt": "Raconte une petite expérience liée à « la note »."
+      },
+      {
+        "topic": "الدراسة",
+        "cue": "l’examen",
+        "ar": "الامتحان",
+        "prompt": "Imagine un échange pratique dans lequel tu utilises « l’examen »."
+      },
+      {
+        "topic": "الدراسة",
+        "cue": "le cahier",
+        "ar": "الدفتر",
+        "prompt": "Pose deux questions à un interlocuteur au sujet de « le cahier »."
+      },
+      {
+        "topic": "الدراسة",
+        "cue": "le dictionnaire",
+        "ar": "القاموس",
+        "prompt": "Explique ce que tu ferais dans une situation liée à « le dictionnaire »."
+      },
+      {
+        "topic": "الدراسة",
+        "cue": "la leçon",
+        "ar": "الحصة",
+        "prompt": "Prépare un court dialogue pour demander un renseignement en utilisant « la leçon »."
+      },
+      {
+        "topic": "الدراسة",
+        "cue": "la règle",
+        "ar": "القاعدة",
+        "prompt": "Décris une situation passée et emploie « la règle »."
+      },
+      {
+        "topic": "الدراسة",
+        "cue": "la bibliothèque",
+        "ar": "المكتبة",
+        "prompt": "Propose un plan pour demain en utilisant « la bibliothèque »."
+      },
+      {
+        "topic": "التواصل",
+        "cue": "le message",
+        "ar": "الرسالة",
+        "prompt": "Donne un exemple de conversation avec « le message », puis précise un détail."
+      },
+      {
+        "topic": "التواصل",
+        "cue": "l’adresse",
+        "ar": "العنوان",
+        "prompt": "Imagine un malentendu et clarifie-le en utilisant « l’adresse »."
+      },
+      {
+        "topic": "التواصل",
+        "cue": "le numéro",
+        "ar": "الرقم",
+        "prompt": "Raconte une petite expérience liée à « le numéro »."
+      },
+      {
+        "topic": "التواصل",
+        "cue": "le téléphone",
+        "ar": "الهاتف",
+        "prompt": "Imagine un échange pratique dans lequel tu utilises « le téléphone »."
+      },
+      {
+        "topic": "التواصل",
+        "cue": "le courriel",
+        "ar": "البريد الإلكتروني",
+        "prompt": "Pose deux questions à un interlocuteur au sujet de « le courriel »."
+      },
+      {
+        "topic": "التواصل",
+        "cue": "le mot de passe",
+        "ar": "كلمة المرور",
+        "prompt": "Explique ce que tu ferais dans une situation liée à « le mot de passe »."
+      },
+      {
+        "topic": "التواصل",
+        "cue": "le réseau",
+        "ar": "الشبكة",
+        "prompt": "Prépare un court dialogue pour demander un renseignement en utilisant « le réseau »."
+      },
+      {
+        "topic": "التواصل",
+        "cue": "appeler",
+        "ar": "يتصل",
+        "prompt": "Décris une situation passée et emploie « appeler »."
+      },
+      {
+        "topic": "التواصل",
+        "cue": "envoyer",
+        "ar": "يرسل",
+        "prompt": "Propose un plan pour demain en utilisant « envoyer »."
+      },
+      {
+        "topic": "التواصل",
+        "cue": "répondre",
+        "ar": "يجيب",
+        "prompt": "Demande poliment une précision au sujet de « répondre »."
+      },
+      {
+        "topic": "المشاعر",
+        "cue": "heureux",
+        "ar": "سعيد",
+        "prompt": "Imagine un malentendu et clarifie-le en utilisant « heureux »."
+      },
+      {
+        "topic": "المشاعر",
+        "cue": "triste",
+        "ar": "حزين",
+        "prompt": "Raconte une petite expérience liée à « triste »."
+      },
+      {
+        "topic": "المشاعر",
+        "cue": "inquiet",
+        "ar": "قلق",
+        "prompt": "Imagine un échange pratique dans lequel tu utilises « inquiet »."
+      },
+      {
+        "topic": "المشاعر",
+        "cue": "surpris",
+        "ar": "متفاجئ",
+        "prompt": "Pose deux questions à un interlocuteur au sujet de « surpris »."
+      },
+      {
+        "topic": "المشاعر",
+        "cue": "fier",
+        "ar": "فخور",
+        "prompt": "Explique ce que tu ferais dans une situation liée à « fier »."
+      },
+      {
+        "topic": "المشاعر",
+        "cue": "timide",
+        "ar": "خجول",
+        "prompt": "Prépare un court dialogue pour demander un renseignement en utilisant « timide »."
+      },
+      {
+        "topic": "المشاعر",
+        "cue": "content",
+        "ar": "مسرور",
+        "prompt": "Décris une situation passée et emploie « content »."
+      },
+      {
+        "topic": "المشاعر",
+        "cue": "déçu",
+        "ar": "محبط",
+        "prompt": "Propose un plan pour demain en utilisant « déçu »."
+      },
+      {
+        "topic": "المشاعر",
+        "cue": "calme",
+        "ar": "هادئ",
+        "prompt": "Demande poliment une précision au sujet de « calme »."
+      },
+      {
+        "topic": "المشاعر",
+        "cue": "pressé",
+        "ar": "مستعجل",
+        "prompt": "Donne un exemple de conversation avec « pressé », puis précise un détail."
+      }
+    ]
+  },
+  "B1": {
+    "vocab": [
+      {
+        "es": "l’expérience",
+        "ar": "التجربة"
+      },
+      {
+        "es": "le souvenir",
+        "ar": "الذكرى"
+      },
+      {
+        "es": "l’habitude",
+        "ar": "العادة"
+      },
+      {
+        "es": "le changement",
+        "ar": "التغيير"
+      },
+      {
+        "es": "le défi",
+        "ar": "التحدي"
+      },
+      {
+        "es": "la réussite",
+        "ar": "النجاح"
+      },
+      {
+        "es": "l’échec",
+        "ar": "الفشل"
+      },
+      {
+        "es": "le progrès",
+        "ar": "التقدم"
+      },
+      {
+        "es": "l’aventure",
+        "ar": "المغامرة"
+      },
+      {
+        "es": "le parcours",
+        "ar": "المسار"
+      },
+      {
+        "es": "la confiance",
+        "ar": "الثقة"
+      },
+      {
+        "es": "le respect",
+        "ar": "الاحترام"
+      },
+      {
+        "es": "le soutien",
+        "ar": "الدعم"
+      },
+      {
+        "es": "la dispute",
+        "ar": "الشجار"
+      },
+      {
+        "es": "la promesse",
+        "ar": "الوعد"
+      },
+      {
+        "es": "le conseil",
+        "ar": "النصيحة"
+      },
+      {
+        "es": "la rencontre",
+        "ar": "اللقاء"
+      },
+      {
+        "es": "l’entraide",
+        "ar": "المساعدة المتبادلة"
+      },
+      {
+        "es": "la patience",
+        "ar": "الصبر"
+      },
+      {
+        "es": "la solidarité",
+        "ar": "التضامن"
+      },
+      {
+        "es": "la candidature",
+        "ar": "طلب التوظيف"
+      },
+      {
+        "es": "l’entretien",
+        "ar": "المقابلة"
+      },
+      {
+        "es": "la compétence",
+        "ar": "المهارة"
+      },
+      {
+        "es": "la formation",
+        "ar": "التدريب"
+      },
+      {
+        "es": "la responsabilité",
+        "ar": "المسؤولية"
+      },
+      {
+        "es": "la tâche",
+        "ar": "المهمة"
+      },
+      {
+        "es": "l’objectif",
+        "ar": "الهدف"
+      },
+      {
+        "es": "le stage",
+        "ar": "التدريب العملي"
+      },
+      {
+        "es": "le chômage",
+        "ar": "البطالة"
+      },
+      {
+        "es": "le projet",
+        "ar": "المشروع"
+      },
+      {
+        "es": "la pollution",
+        "ar": "التلوث"
+      },
+      {
+        "es": "le déchet",
+        "ar": "النفاية"
+      },
+      {
+        "es": "le tri",
+        "ar": "الفرز"
+      },
+      {
+        "es": "le recyclage",
+        "ar": "إعادة التدوير"
+      },
+      {
+        "es": "l’énergie",
+        "ar": "الطاقة"
+      },
+      {
+        "es": "la forêt",
+        "ar": "الغابة"
+      },
+      {
+        "es": "la planète",
+        "ar": "الكوكب"
+      },
+      {
+        "es": "la ressource",
+        "ar": "المورد"
+      },
+      {
+        "es": "le climat",
+        "ar": "المناخ"
+      },
+      {
+        "es": "la protection",
+        "ar": "الحماية"
+      },
+      {
+        "es": "l’application",
+        "ar": "التطبيق"
+      },
+      {
+        "es": "le logiciel",
+        "ar": "البرنامج"
+      },
+      {
+        "es": "le fichier",
+        "ar": "الملف"
+      },
+      {
+        "es": "l’écran",
+        "ar": "الشاشة"
+      },
+      {
+        "es": "la connexion",
+        "ar": "الاتصال"
+      },
+      {
+        "es": "la recherche",
+        "ar": "البحث"
+      },
+      {
+        "es": "le téléchargement",
+        "ar": "التنزيل"
+      },
+      {
+        "es": "la mise à jour",
+        "ar": "التحديث"
+      },
+      {
+        "es": "la panne",
+        "ar": "العطل"
+      },
+      {
+        "es": "la sécurité",
+        "ar": "الأمان"
+      },
+      {
+        "es": "le quartier",
+        "ar": "الحي"
+      },
+      {
+        "es": "le voisinage",
+        "ar": "الجوار"
+      },
+      {
+        "es": "le bénévole",
+        "ar": "المتطوع"
+      },
+      {
+        "es": "l’association",
+        "ar": "الجمعية"
+      },
+      {
+        "es": "l’égalité",
+        "ar": "المساواة"
+      },
+      {
+        "es": "la liberté",
+        "ar": "الحرية"
+      },
+      {
+        "es": "la diversité",
+        "ar": "التنوع"
+      },
+      {
+        "es": "la tradition",
+        "ar": "التقاليد"
+      },
+      {
+        "es": "la coutume",
+        "ar": "العرف"
+      },
+      {
+        "es": "l’accueil",
+        "ar": "الترحيب"
+      },
+      {
+        "es": "l’article",
+        "ar": "المقال"
+      },
+      {
+        "es": "le reportage",
+        "ar": "التقرير الصحفي"
+      },
+      {
+        "es": "le journal",
+        "ar": "الصحيفة"
+      },
+      {
+        "es": "la publicité",
+        "ar": "الإعلان"
+      },
+      {
+        "es": "la chaîne",
+        "ar": "القناة"
+      },
+      {
+        "es": "le témoignage",
+        "ar": "الشهادة"
+      },
+      {
+        "es": "la source",
+        "ar": "المصدر"
+      },
+      {
+        "es": "l’information",
+        "ar": "المعلومة"
+      },
+      {
+        "es": "la rumeur",
+        "ar": "الشائعة"
+      },
+      {
+        "es": "le titre",
+        "ar": "العنوان الرئيسي"
+      },
+      {
+        "es": "le budget",
+        "ar": "الميزانية"
+      },
+      {
+        "es": "la dépense",
+        "ar": "النفقة"
+      },
+      {
+        "es": "l’économie",
+        "ar": "الاقتصاد"
+      },
+      {
+        "es": "le loyer",
+        "ar": "الإيجار"
+      },
+      {
+        "es": "l’épargne",
+        "ar": "الادخار"
+      },
+      {
+        "es": "la dette",
+        "ar": "الدين"
+      },
+      {
+        "es": "le prix",
+        "ar": "السعر"
+      },
+      {
+        "es": "le revenu",
+        "ar": "الدخل"
+      },
+      {
+        "es": "la hausse",
+        "ar": "الارتفاع"
+      },
+      {
+        "es": "la baisse",
+        "ar": "الانخفاض"
+      },
+      {
+        "es": "la plainte",
+        "ar": "الشكوى"
+      },
+      {
+        "es": "la solution",
+        "ar": "الحل"
+      },
+      {
+        "es": "l’erreur",
+        "ar": "الخطأ"
+      },
+      {
+        "es": "le malentendu",
+        "ar": "سوء الفهم"
+      },
+      {
+        "es": "le choix",
+        "ar": "الاختيار"
+      },
+      {
+        "es": "l’avis",
+        "ar": "الرأي"
+      },
+      {
+        "es": "la décision",
+        "ar": "القرار"
+      },
+      {
+        "es": "la conséquence",
+        "ar": "النتيجة"
+      },
+      {
+        "es": "la cause",
+        "ar": "السبب"
+      },
+      {
+        "es": "le risque",
+        "ar": "المخاطرة"
+      },
+      {
+        "es": "pourtant",
+        "ar": "ومع ذلك"
+      },
+      {
+        "es": "d’ailleurs",
+        "ar": "فضلاً عن ذلك"
+      },
+      {
+        "es": "en revanche",
+        "ar": "في المقابل"
+      },
+      {
+        "es": "désormais",
+        "ar": "من الآن فصاعداً"
+      },
+      {
+        "es": "auparavant",
+        "ar": "سابقاً"
+      },
+      {
+        "es": "environ",
+        "ar": "تقريباً"
+      },
+      {
+        "es": "davantage",
+        "ar": "أكثر"
+      },
+      {
+        "es": "rarement",
+        "ar": "نادراً"
+      },
+      {
+        "es": "notamment",
+        "ar": "على وجه الخصوص"
+      },
+      {
+        "es": "finalement",
+        "ar": "في النهاية"
+      }
+    ],
+    "convo": [
+      {
+        "topic": "التجارب",
+        "cue": "l’expérience",
+        "ar": "التجربة",
+        "prompt": "Raconte une expérience personnelle en utilisant « l’expérience » et explique ce que tu en as appris."
+      },
+      {
+        "topic": "التجارب",
+        "cue": "le souvenir",
+        "ar": "الذكرى",
+        "prompt": "Exprime ton opinion à propos de « le souvenir » avec une raison et un exemple."
+      },
+      {
+        "topic": "التجارب",
+        "cue": "l’habitude",
+        "ar": "العادة",
+        "prompt": "Imagine un problème lié à « l’habitude » et propose une solution."
+      },
+      {
+        "topic": "التجارب",
+        "cue": "le changement",
+        "ar": "التغيير",
+        "prompt": "Compare deux situations dans lesquelles « le changement » joue un rôle."
+      },
+      {
+        "topic": "التجارب",
+        "cue": "le défi",
+        "ar": "التحدي",
+        "prompt": "Donne un conseil à un ami en employant « le défi » et justifie-le."
+      },
+      {
+        "topic": "التجارب",
+        "cue": "la réussite",
+        "ar": "النجاح",
+        "prompt": "Décris un changement que tu as observé et utilise « la réussite »."
+      },
+      {
+        "topic": "التجارب",
+        "cue": "l’échec",
+        "ar": "الفشل",
+        "prompt": "Prépare une réponse à un interlocuteur qui te demande de préciser « l’échec »."
+      },
+      {
+        "topic": "التجارب",
+        "cue": "le progrès",
+        "ar": "التقدم",
+        "prompt": "Présente une situation réelle ou imaginaire avec « le progrès », puis explique ses conséquences."
+      },
+      {
+        "topic": "التجارب",
+        "cue": "l’aventure",
+        "ar": "المغامرة",
+        "prompt": "Raconte une anecdote en utilisant « l’aventure » dans un contexte naturel."
+      },
+      {
+        "topic": "التجارب",
+        "cue": "le parcours",
+        "ar": "المسار",
+        "prompt": "Explique à un ami comment employer « le parcours » dans une conversation."
+      },
+      {
+        "topic": "العلاقات",
+        "cue": "la confiance",
+        "ar": "الثقة",
+        "prompt": "Exprime ton opinion à propos de « la confiance » avec une raison et un exemple."
+      },
+      {
+        "topic": "العلاقات",
+        "cue": "le respect",
+        "ar": "الاحترام",
+        "prompt": "Imagine un problème lié à « le respect » et propose une solution."
+      },
+      {
+        "topic": "العلاقات",
+        "cue": "le soutien",
+        "ar": "الدعم",
+        "prompt": "Compare deux situations dans lesquelles « le soutien » joue un rôle."
+      },
+      {
+        "topic": "العلاقات",
+        "cue": "la dispute",
+        "ar": "الشجار",
+        "prompt": "Donne un conseil à un ami en employant « la dispute » et justifie-le."
+      },
+      {
+        "topic": "العلاقات",
+        "cue": "la promesse",
+        "ar": "الوعد",
+        "prompt": "Décris un changement que tu as observé et utilise « la promesse »."
+      },
+      {
+        "topic": "العلاقات",
+        "cue": "le conseil",
+        "ar": "النصيحة",
+        "prompt": "Prépare une réponse à un interlocuteur qui te demande de préciser « le conseil »."
+      },
+      {
+        "topic": "العلاقات",
+        "cue": "la rencontre",
+        "ar": "اللقاء",
+        "prompt": "Présente une situation réelle ou imaginaire avec « la rencontre », puis explique ses conséquences."
+      },
+      {
+        "topic": "العلاقات",
+        "cue": "l’entraide",
+        "ar": "المساعدة المتبادلة",
+        "prompt": "Raconte une anecdote en utilisant « l’entraide » dans un contexte naturel."
+      },
+      {
+        "topic": "العلاقات",
+        "cue": "la patience",
+        "ar": "الصبر",
+        "prompt": "Explique à un ami comment employer « la patience » dans une conversation."
+      },
+      {
+        "topic": "العلاقات",
+        "cue": "la solidarité",
+        "ar": "التضامن",
+        "prompt": "Raconte une expérience personnelle en utilisant « la solidarité » et explique ce que tu en as appris."
+      },
+      {
+        "topic": "العمل",
+        "cue": "la candidature",
+        "ar": "طلب التوظيف",
+        "prompt": "Imagine un problème lié à « la candidature » et propose une solution."
+      },
+      {
+        "topic": "العمل",
+        "cue": "l’entretien",
+        "ar": "المقابلة",
+        "prompt": "Compare deux situations dans lesquelles « l’entretien » joue un rôle."
+      },
+      {
+        "topic": "العمل",
+        "cue": "la compétence",
+        "ar": "المهارة",
+        "prompt": "Donne un conseil à un ami en employant « la compétence » et justifie-le."
+      },
+      {
+        "topic": "العمل",
+        "cue": "la formation",
+        "ar": "التدريب",
+        "prompt": "Décris un changement que tu as observé et utilise « la formation »."
+      },
+      {
+        "topic": "العمل",
+        "cue": "la responsabilité",
+        "ar": "المسؤولية",
+        "prompt": "Prépare une réponse à un interlocuteur qui te demande de préciser « la responsabilité »."
+      },
+      {
+        "topic": "العمل",
+        "cue": "la tâche",
+        "ar": "المهمة",
+        "prompt": "Présente une situation réelle ou imaginaire avec « la tâche », puis explique ses conséquences."
+      },
+      {
+        "topic": "العمل",
+        "cue": "l’objectif",
+        "ar": "الهدف",
+        "prompt": "Raconte une anecdote en utilisant « l’objectif » dans un contexte naturel."
+      },
+      {
+        "topic": "العمل",
+        "cue": "le stage",
+        "ar": "التدريب العملي",
+        "prompt": "Explique à un ami comment employer « le stage » dans une conversation."
+      },
+      {
+        "topic": "العمل",
+        "cue": "le chômage",
+        "ar": "البطالة",
+        "prompt": "Raconte une expérience personnelle en utilisant « le chômage » et explique ce que tu en as appris."
+      },
+      {
+        "topic": "العمل",
+        "cue": "le projet",
+        "ar": "المشروع",
+        "prompt": "Exprime ton opinion à propos de « le projet » avec une raison et un exemple."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "la pollution",
+        "ar": "التلوث",
+        "prompt": "Compare deux situations dans lesquelles « la pollution » joue un rôle."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "le déchet",
+        "ar": "النفاية",
+        "prompt": "Donne un conseil à un ami en employant « le déchet » et justifie-le."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "le tri",
+        "ar": "الفرز",
+        "prompt": "Décris un changement que tu as observé et utilise « le tri »."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "le recyclage",
+        "ar": "إعادة التدوير",
+        "prompt": "Prépare une réponse à un interlocuteur qui te demande de préciser « le recyclage »."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "l’énergie",
+        "ar": "الطاقة",
+        "prompt": "Présente une situation réelle ou imaginaire avec « l’énergie », puis explique ses conséquences."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "la forêt",
+        "ar": "الغابة",
+        "prompt": "Raconte une anecdote en utilisant « la forêt » dans un contexte naturel."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "la planète",
+        "ar": "الكوكب",
+        "prompt": "Explique à un ami comment employer « la planète » dans une conversation."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "la ressource",
+        "ar": "المورد",
+        "prompt": "Raconte une expérience personnelle en utilisant « la ressource » et explique ce que tu en as appris."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "le climat",
+        "ar": "المناخ",
+        "prompt": "Exprime ton opinion à propos de « le climat » avec une raison et un exemple."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "la protection",
+        "ar": "الحماية",
+        "prompt": "Imagine un problème lié à « la protection » et propose une solution."
+      },
+      {
+        "topic": "التكنولوجيا",
+        "cue": "l’application",
+        "ar": "التطبيق",
+        "prompt": "Donne un conseil à un ami en employant « l’application » et justifie-le."
+      },
+      {
+        "topic": "التكنولوجيا",
+        "cue": "le logiciel",
+        "ar": "البرنامج",
+        "prompt": "Décris un changement que tu as observé et utilise « le logiciel »."
+      },
+      {
+        "topic": "التكنولوجيا",
+        "cue": "le fichier",
+        "ar": "الملف",
+        "prompt": "Prépare une réponse à un interlocuteur qui te demande de préciser « le fichier »."
+      },
+      {
+        "topic": "التكنولوجيا",
+        "cue": "l’écran",
+        "ar": "الشاشة",
+        "prompt": "Présente une situation réelle ou imaginaire avec « l’écran », puis explique ses conséquences."
+      },
+      {
+        "topic": "التكنولوجيا",
+        "cue": "la connexion",
+        "ar": "الاتصال",
+        "prompt": "Raconte une anecdote en utilisant « la connexion » dans un contexte naturel."
+      },
+      {
+        "topic": "التكنولوجيا",
+        "cue": "la recherche",
+        "ar": "البحث",
+        "prompt": "Explique à un ami comment employer « la recherche » dans une conversation."
+      },
+      {
+        "topic": "التكنولوجيا",
+        "cue": "le téléchargement",
+        "ar": "التنزيل",
+        "prompt": "Raconte une expérience personnelle en utilisant « le téléchargement » et explique ce que tu en as appris."
+      },
+      {
+        "topic": "التكنولوجيا",
+        "cue": "la mise à jour",
+        "ar": "التحديث",
+        "prompt": "Exprime ton opinion à propos de « la mise à jour » avec une raison et un exemple."
+      },
+      {
+        "topic": "التكنولوجيا",
+        "cue": "la panne",
+        "ar": "العطل",
+        "prompt": "Imagine un problème lié à « la panne » et propose une solution."
+      },
+      {
+        "topic": "التكنولوجيا",
+        "cue": "la sécurité",
+        "ar": "الأمان",
+        "prompt": "Compare deux situations dans lesquelles « la sécurité » joue un rôle."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "le quartier",
+        "ar": "الحي",
+        "prompt": "Décris un changement que tu as observé et utilise « le quartier »."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "le voisinage",
+        "ar": "الجوار",
+        "prompt": "Prépare une réponse à un interlocuteur qui te demande de préciser « le voisinage »."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "le bénévole",
+        "ar": "المتطوع",
+        "prompt": "Présente une situation réelle ou imaginaire avec « le bénévole », puis explique ses conséquences."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "l’association",
+        "ar": "الجمعية",
+        "prompt": "Raconte une anecdote en utilisant « l’association » dans un contexte naturel."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "l’égalité",
+        "ar": "المساواة",
+        "prompt": "Explique à un ami comment employer « l’égalité » dans une conversation."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "la liberté",
+        "ar": "الحرية",
+        "prompt": "Raconte une expérience personnelle en utilisant « la liberté » et explique ce que tu en as appris."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "la diversité",
+        "ar": "التنوع",
+        "prompt": "Exprime ton opinion à propos de « la diversité » avec une raison et un exemple."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "la tradition",
+        "ar": "التقاليد",
+        "prompt": "Imagine un problème lié à « la tradition » et propose une solution."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "la coutume",
+        "ar": "العرف",
+        "prompt": "Compare deux situations dans lesquelles « la coutume » joue un rôle."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "l’accueil",
+        "ar": "الترحيب",
+        "prompt": "Donne un conseil à un ami en employant « l’accueil » et justifie-le."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "l’article",
+        "ar": "المقال",
+        "prompt": "Prépare une réponse à un interlocuteur qui te demande de préciser « l’article »."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "le reportage",
+        "ar": "التقرير الصحفي",
+        "prompt": "Présente une situation réelle ou imaginaire avec « le reportage », puis explique ses conséquences."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "le journal",
+        "ar": "الصحيفة",
+        "prompt": "Raconte une anecdote en utilisant « le journal » dans un contexte naturel."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "la publicité",
+        "ar": "الإعلان",
+        "prompt": "Explique à un ami comment employer « la publicité » dans une conversation."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "la chaîne",
+        "ar": "القناة",
+        "prompt": "Raconte une expérience personnelle en utilisant « la chaîne » et explique ce que tu en as appris."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "le témoignage",
+        "ar": "الشهادة",
+        "prompt": "Exprime ton opinion à propos de « le témoignage » avec une raison et un exemple."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "la source",
+        "ar": "المصدر",
+        "prompt": "Imagine un problème lié à « la source » et propose une solution."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "l’information",
+        "ar": "المعلومة",
+        "prompt": "Compare deux situations dans lesquelles « l’information » joue un rôle."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "la rumeur",
+        "ar": "الشائعة",
+        "prompt": "Donne un conseil à un ami en employant « la rumeur » et justifie-le."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "le titre",
+        "ar": "العنوان الرئيسي",
+        "prompt": "Décris un changement que tu as observé et utilise « le titre »."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "le budget",
+        "ar": "الميزانية",
+        "prompt": "Présente une situation réelle ou imaginaire avec « le budget », puis explique ses conséquences."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "la dépense",
+        "ar": "النفقة",
+        "prompt": "Raconte une anecdote en utilisant « la dépense » dans un contexte naturel."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "l’économie",
+        "ar": "الاقتصاد",
+        "prompt": "Explique à un ami comment employer « l’économie » dans une conversation."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "le loyer",
+        "ar": "الإيجار",
+        "prompt": "Raconte une expérience personnelle en utilisant « le loyer » et explique ce que tu en as appris."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "l’épargne",
+        "ar": "الادخار",
+        "prompt": "Exprime ton opinion à propos de « l’épargne » avec une raison et un exemple."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "la dette",
+        "ar": "الدين",
+        "prompt": "Imagine un problème lié à « la dette » et propose une solution."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "le prix",
+        "ar": "السعر",
+        "prompt": "Compare deux situations dans lesquelles « le prix » joue un rôle."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "le revenu",
+        "ar": "الدخل",
+        "prompt": "Donne un conseil à un ami en employant « le revenu » et justifie-le."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "la hausse",
+        "ar": "الارتفاع",
+        "prompt": "Décris un changement que tu as observé et utilise « la hausse »."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "la baisse",
+        "ar": "الانخفاض",
+        "prompt": "Prépare une réponse à un interlocuteur qui te demande de préciser « la baisse »."
+      },
+      {
+        "topic": "حل المشكلات",
+        "cue": "la plainte",
+        "ar": "الشكوى",
+        "prompt": "Raconte une anecdote en utilisant « la plainte » dans un contexte naturel."
+      },
+      {
+        "topic": "حل المشكلات",
+        "cue": "la solution",
+        "ar": "الحل",
+        "prompt": "Explique à un ami comment employer « la solution » dans une conversation."
+      },
+      {
+        "topic": "حل المشكلات",
+        "cue": "l’erreur",
+        "ar": "الخطأ",
+        "prompt": "Raconte une expérience personnelle en utilisant « l’erreur » et explique ce que tu en as appris."
+      },
+      {
+        "topic": "حل المشكلات",
+        "cue": "le malentendu",
+        "ar": "سوء الفهم",
+        "prompt": "Exprime ton opinion à propos de « le malentendu » avec une raison et un exemple."
+      },
+      {
+        "topic": "حل المشكلات",
+        "cue": "le choix",
+        "ar": "الاختيار",
+        "prompt": "Imagine un problème lié à « le choix » et propose une solution."
+      },
+      {
+        "topic": "حل المشكلات",
+        "cue": "l’avis",
+        "ar": "الرأي",
+        "prompt": "Compare deux situations dans lesquelles « l’avis » joue un rôle."
+      },
+      {
+        "topic": "حل المشكلات",
+        "cue": "la décision",
+        "ar": "القرار",
+        "prompt": "Donne un conseil à un ami en employant « la décision » et justifie-le."
+      },
+      {
+        "topic": "حل المشكلات",
+        "cue": "la conséquence",
+        "ar": "النتيجة",
+        "prompt": "Décris un changement que tu as observé et utilise « la conséquence »."
+      },
+      {
+        "topic": "حل المشكلات",
+        "cue": "la cause",
+        "ar": "السبب",
+        "prompt": "Prépare une réponse à un interlocuteur qui te demande de préciser « la cause »."
+      },
+      {
+        "topic": "حل المشكلات",
+        "cue": "le risque",
+        "ar": "المخاطرة",
+        "prompt": "Présente une situation réelle ou imaginaire avec « le risque », puis explique ses conséquences."
+      },
+      {
+        "topic": "التعبير",
+        "cue": "pourtant",
+        "ar": "ومع ذلك",
+        "prompt": "Explique à un ami comment employer « pourtant » dans une conversation."
+      },
+      {
+        "topic": "التعبير",
+        "cue": "d’ailleurs",
+        "ar": "فضلاً عن ذلك",
+        "prompt": "Raconte une expérience personnelle en utilisant « d’ailleurs » et explique ce que tu en as appris."
+      },
+      {
+        "topic": "التعبير",
+        "cue": "en revanche",
+        "ar": "في المقابل",
+        "prompt": "Exprime ton opinion à propos de « en revanche » avec une raison et un exemple."
+      },
+      {
+        "topic": "التعبير",
+        "cue": "désormais",
+        "ar": "من الآن فصاعداً",
+        "prompt": "Imagine un problème lié à « désormais » et propose une solution."
+      },
+      {
+        "topic": "التعبير",
+        "cue": "auparavant",
+        "ar": "سابقاً",
+        "prompt": "Compare deux situations dans lesquelles « auparavant » joue un rôle."
+      },
+      {
+        "topic": "التعبير",
+        "cue": "environ",
+        "ar": "تقريباً",
+        "prompt": "Donne un conseil à un ami en employant « environ » et justifie-le."
+      },
+      {
+        "topic": "التعبير",
+        "cue": "davantage",
+        "ar": "أكثر",
+        "prompt": "Décris un changement que tu as observé et utilise « davantage »."
+      },
+      {
+        "topic": "التعبير",
+        "cue": "rarement",
+        "ar": "نادراً",
+        "prompt": "Prépare une réponse à un interlocuteur qui te demande de préciser « rarement »."
+      },
+      {
+        "topic": "التعبير",
+        "cue": "notamment",
+        "ar": "على وجه الخصوص",
+        "prompt": "Présente une situation réelle ou imaginaire avec « notamment », puis explique ses conséquences."
+      },
+      {
+        "topic": "التعبير",
+        "cue": "finalement",
+        "ar": "في النهاية",
+        "prompt": "Raconte une anecdote en utilisant « finalement » dans un contexte naturel."
+      }
+    ]
+  },
+  "B2": {
+    "vocab": [
+      {
+        "es": "l’argument",
+        "ar": "الحجة"
+      },
+      {
+        "es": "l’objection",
+        "ar": "الاعتراض"
+      },
+      {
+        "es": "le désaccord",
+        "ar": "الخلاف"
+      },
+      {
+        "es": "le compromis",
+        "ar": "الحل الوسط"
+      },
+      {
+        "es": "la concession",
+        "ar": "التنازل"
+      },
+      {
+        "es": "la nuance",
+        "ar": "الدقة في التمييز"
+      },
+      {
+        "es": "la preuve",
+        "ar": "الدليل"
+      },
+      {
+        "es": "l’hypothèse",
+        "ar": "الفرضية"
+      },
+      {
+        "es": "la contradiction",
+        "ar": "التناقض"
+      },
+      {
+        "es": "la réfutation",
+        "ar": "الدحض"
+      },
+      {
+        "es": "l’inégalité",
+        "ar": "عدم المساواة"
+      },
+      {
+        "es": "l’exclusion",
+        "ar": "الإقصاء"
+      },
+      {
+        "es": "la précarité",
+        "ar": "الهشاشة المعيشية"
+      },
+      {
+        "es": "l’intégration",
+        "ar": "الاندماج"
+      },
+      {
+        "es": "la discrimination",
+        "ar": "التمييز"
+      },
+      {
+        "es": "la citoyenneté",
+        "ar": "المواطنة"
+      },
+      {
+        "es": "la cohésion",
+        "ar": "التماسك"
+      },
+      {
+        "es": "le préjugé",
+        "ar": "الحكم المسبق"
+      },
+      {
+        "es": "la mixité",
+        "ar": "التنوع والاختلاط"
+      },
+      {
+        "es": "l’autonomie",
+        "ar": "الاستقلالية"
+      },
+      {
+        "es": "l’inflation",
+        "ar": "التضخم"
+      },
+      {
+        "es": "la croissance",
+        "ar": "النمو"
+      },
+      {
+        "es": "la récession",
+        "ar": "الركود"
+      },
+      {
+        "es": "l’investissement",
+        "ar": "الاستثمار"
+      },
+      {
+        "es": "la concurrence",
+        "ar": "المنافسة"
+      },
+      {
+        "es": "la rentabilité",
+        "ar": "الربحية"
+      },
+      {
+        "es": "le pouvoir d’achat",
+        "ar": "القوة الشرائية"
+      },
+      {
+        "es": "la pénurie",
+        "ar": "النقص"
+      },
+      {
+        "es": "la subvention",
+        "ar": "الدعم المالي"
+      },
+      {
+        "es": "la fiscalité",
+        "ar": "النظام الضريبي"
+      },
+      {
+        "es": "la biodiversité",
+        "ar": "التنوع البيولوجي"
+      },
+      {
+        "es": "la sécheresse",
+        "ar": "الجفاف"
+      },
+      {
+        "es": "l’inondation",
+        "ar": "الفيضان"
+      },
+      {
+        "es": "l’empreinte carbone",
+        "ar": "البصمة الكربونية"
+      },
+      {
+        "es": "la transition énergétique",
+        "ar": "التحول الطاقي"
+      },
+      {
+        "es": "la déforestation",
+        "ar": "إزالة الغابات"
+      },
+      {
+        "es": "le réchauffement",
+        "ar": "الاحترار"
+      },
+      {
+        "es": "la préservation",
+        "ar": "الصون"
+      },
+      {
+        "es": "la sobriété",
+        "ar": "ترشيد الاستهلاك"
+      },
+      {
+        "es": "la durabilité",
+        "ar": "الاستدامة"
+      },
+      {
+        "es": "la pédagogie",
+        "ar": "علم التربية"
+      },
+      {
+        "es": "l’apprentissage",
+        "ar": "التعلم"
+      },
+      {
+        "es": "l’évaluation",
+        "ar": "التقييم"
+      },
+      {
+        "es": "le programme",
+        "ar": "المنهج"
+      },
+      {
+        "es": "le décrochage scolaire",
+        "ar": "التسرب الدراسي"
+      },
+      {
+        "es": "la bourse",
+        "ar": "المنحة"
+      },
+      {
+        "es": "le cursus",
+        "ar": "المسار الدراسي"
+      },
+      {
+        "es": "l’orientation",
+        "ar": "التوجيه الدراسي"
+      },
+      {
+        "es": "l’accompagnement",
+        "ar": "المرافقة والدعم"
+      },
+      {
+        "es": "la méthodologie",
+        "ar": "المنهجية"
+      },
+      {
+        "es": "la négociation",
+        "ar": "التفاوض"
+      },
+      {
+        "es": "la productivité",
+        "ar": "الإنتاجية"
+      },
+      {
+        "es": "le télétravail",
+        "ar": "العمل عن بعد"
+      },
+      {
+        "es": "la mobilité",
+        "ar": "الحركية"
+      },
+      {
+        "es": "la promotion",
+        "ar": "الترقية"
+      },
+      {
+        "es": "le recrutement",
+        "ar": "التوظيف"
+      },
+      {
+        "es": "le licenciement",
+        "ar": "الفصل من العمل"
+      },
+      {
+        "es": "la reconversion",
+        "ar": "تغيير المسار المهني"
+      },
+      {
+        "es": "la rémunération",
+        "ar": "الأجر"
+      },
+      {
+        "es": "la polyvalence",
+        "ar": "تعدد المهارات"
+      },
+      {
+        "es": "la désinformation",
+        "ar": "التضليل الإعلامي"
+      },
+      {
+        "es": "la censure",
+        "ar": "الرقابة"
+      },
+      {
+        "es": "la diffusion",
+        "ar": "البث"
+      },
+      {
+        "es": "la fiabilité",
+        "ar": "الموثوقية"
+      },
+      {
+        "es": "la confidentialité",
+        "ar": "السرية"
+      },
+      {
+        "es": "la vie privée",
+        "ar": "الخصوصية"
+      },
+      {
+        "es": "la surveillance",
+        "ar": "المراقبة"
+      },
+      {
+        "es": "le harcèlement",
+        "ar": "المضايقة"
+      },
+      {
+        "es": "la modération",
+        "ar": "الإشراف على المحتوى"
+      },
+      {
+        "es": "le droit d’auteur",
+        "ar": "حق المؤلف"
+      },
+      {
+        "es": "la prévention",
+        "ar": "الوقاية"
+      },
+      {
+        "es": "le dépistage",
+        "ar": "الكشف المبكر"
+      },
+      {
+        "es": "le diagnostic",
+        "ar": "التشخيص"
+      },
+      {
+        "es": "le traitement",
+        "ar": "العلاج"
+      },
+      {
+        "es": "la guérison",
+        "ar": "الشفاء"
+      },
+      {
+        "es": "la dépendance",
+        "ar": "الاعتماد أو الإدمان"
+      },
+      {
+        "es": "le bien-être",
+        "ar": "الرفاه"
+      },
+      {
+        "es": "l’épuisement",
+        "ar": "الإنهاك"
+      },
+      {
+        "es": "la consultation",
+        "ar": "الاستشارة"
+      },
+      {
+        "es": "le remboursement des soins",
+        "ar": "تعويض تكاليف العلاج"
+      },
+      {
+        "es": "la législation",
+        "ar": "التشريع"
+      },
+      {
+        "es": "le règlement",
+        "ar": "اللائحة"
+      },
+      {
+        "es": "l’obligation",
+        "ar": "الالتزام"
+      },
+      {
+        "es": "l’autorisation",
+        "ar": "الإذن"
+      },
+      {
+        "es": "la sanction",
+        "ar": "العقوبة"
+      },
+      {
+        "es": "le recours",
+        "ar": "الطعن"
+      },
+      {
+        "es": "le litige",
+        "ar": "النزاع القانوني"
+      },
+      {
+        "es": "la responsabilité civile",
+        "ar": "المسؤولية المدنية"
+      },
+      {
+        "es": "la plainte pénale",
+        "ar": "الشكوى الجنائية"
+      },
+      {
+        "es": "la propriété",
+        "ar": "الملكية"
+      },
+      {
+        "es": "en dépit de",
+        "ar": "على الرغم من"
+      },
+      {
+        "es": "à condition que",
+        "ar": "بشرط أن"
+      },
+      {
+        "es": "dans la mesure où",
+        "ar": "بقدر ما"
+      },
+      {
+        "es": "en l’occurrence",
+        "ar": "في الحالة المعنية"
+      },
+      {
+        "es": "par conséquent",
+        "ar": "وبالتالي"
+      },
+      {
+        "es": "à cet égard",
+        "ar": "في هذا الصدد"
+      },
+      {
+        "es": "à défaut de",
+        "ar": "في غياب"
+      },
+      {
+        "es": "en vue de",
+        "ar": "بهدف"
+      },
+      {
+        "es": "quitte à",
+        "ar": "حتى لو تطلب الأمر"
+      },
+      {
+        "es": "faute de",
+        "ar": "بسبب عدم توفر"
+      }
+    ],
+    "convo": [
+      {
+        "topic": "النقاش",
+        "cue": "l’argument",
+        "ar": "الحجة",
+        "prompt": "Défends une position dans un débat en employant « l’argument », puis formule une objection possible."
+      },
+      {
+        "topic": "النقاش",
+        "cue": "l’objection",
+        "ar": "الاعتراض",
+        "prompt": "Présente deux points de vue sur un sujet lié à « l’objection » et justifie ton choix."
+      },
+      {
+        "topic": "النقاش",
+        "cue": "le désaccord",
+        "ar": "الخلاف",
+        "prompt": "Propose une mesure concrète et évalue ses limites en utilisant « le désaccord »."
+      },
+      {
+        "topic": "النقاش",
+        "cue": "le compromis",
+        "ar": "الحل الوسط",
+        "prompt": "Réponds à une critique de ton interlocuteur en intégrant « le compromis »."
+      },
+      {
+        "topic": "النقاش",
+        "cue": "la concession",
+        "ar": "التنازل",
+        "prompt": "Construis un argument nuancé avec « la concession » et un exemple concret."
+      },
+      {
+        "topic": "النقاش",
+        "cue": "la nuance",
+        "ar": "الدقة في التمييز",
+        "prompt": "Imagine une négociation dans laquelle « la nuance » est pertinent ; cherche un compromis."
+      },
+      {
+        "topic": "النقاش",
+        "cue": "la preuve",
+        "ar": "الدليل",
+        "prompt": "Explique un enjeu de société en utilisant « la preuve » et en distinguant causes et effets."
+      },
+      {
+        "topic": "النقاش",
+        "cue": "l’hypothèse",
+        "ar": "الفرضية",
+        "prompt": "Présente une alternative à une proposition en employant « l’hypothèse »."
+      },
+      {
+        "topic": "النقاش",
+        "cue": "la contradiction",
+        "ar": "التناقض",
+        "prompt": "Compare les avantages et les inconvénients d’une décision liée à « la contradiction »."
+      },
+      {
+        "topic": "النقاش",
+        "cue": "la réfutation",
+        "ar": "الدحض",
+        "prompt": "Formule une recommandation argumentée en utilisant « la réfutation »."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "l’inégalité",
+        "ar": "عدم المساواة",
+        "prompt": "Présente deux points de vue sur un sujet lié à « l’inégalité » et justifie ton choix."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "l’exclusion",
+        "ar": "الإقصاء",
+        "prompt": "Propose une mesure concrète et évalue ses limites en utilisant « l’exclusion »."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "la précarité",
+        "ar": "الهشاشة المعيشية",
+        "prompt": "Réponds à une critique de ton interlocuteur en intégrant « la précarité »."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "l’intégration",
+        "ar": "الاندماج",
+        "prompt": "Construis un argument nuancé avec « l’intégration » et un exemple concret."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "la discrimination",
+        "ar": "التمييز",
+        "prompt": "Imagine une négociation dans laquelle « la discrimination » est pertinent ; cherche un compromis."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "la citoyenneté",
+        "ar": "المواطنة",
+        "prompt": "Explique un enjeu de société en utilisant « la citoyenneté » et en distinguant causes et effets."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "la cohésion",
+        "ar": "التماسك",
+        "prompt": "Présente une alternative à une proposition en employant « la cohésion »."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "le préjugé",
+        "ar": "الحكم المسبق",
+        "prompt": "Compare les avantages et les inconvénients d’une décision liée à « le préjugé »."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "la mixité",
+        "ar": "التنوع والاختلاط",
+        "prompt": "Formule une recommandation argumentée en utilisant « la mixité »."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "l’autonomie",
+        "ar": "الاستقلالية",
+        "prompt": "Défends une position dans un débat en employant « l’autonomie », puis formule une objection possible."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "l’inflation",
+        "ar": "التضخم",
+        "prompt": "Propose une mesure concrète et évalue ses limites en utilisant « l’inflation »."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "la croissance",
+        "ar": "النمو",
+        "prompt": "Réponds à une critique de ton interlocuteur en intégrant « la croissance »."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "la récession",
+        "ar": "الركود",
+        "prompt": "Construis un argument nuancé avec « la récession » et un exemple concret."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "l’investissement",
+        "ar": "الاستثمار",
+        "prompt": "Imagine une négociation dans laquelle « l’investissement » est pertinent ; cherche un compromis."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "la concurrence",
+        "ar": "المنافسة",
+        "prompt": "Explique un enjeu de société en utilisant « la concurrence » et en distinguant causes et effets."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "la rentabilité",
+        "ar": "الربحية",
+        "prompt": "Présente une alternative à une proposition en employant « la rentabilité »."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "le pouvoir d’achat",
+        "ar": "القوة الشرائية",
+        "prompt": "Compare les avantages et les inconvénients d’une décision liée à « le pouvoir d’achat »."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "la pénurie",
+        "ar": "النقص",
+        "prompt": "Formule une recommandation argumentée en utilisant « la pénurie »."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "la subvention",
+        "ar": "الدعم المالي",
+        "prompt": "Défends une position dans un débat en employant « la subvention », puis formule une objection possible."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "la fiscalité",
+        "ar": "النظام الضريبي",
+        "prompt": "Présente deux points de vue sur un sujet lié à « la fiscalité » et justifie ton choix."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "la biodiversité",
+        "ar": "التنوع البيولوجي",
+        "prompt": "Réponds à une critique de ton interlocuteur en intégrant « la biodiversité »."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "la sécheresse",
+        "ar": "الجفاف",
+        "prompt": "Construis un argument nuancé avec « la sécheresse » et un exemple concret."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "l’inondation",
+        "ar": "الفيضان",
+        "prompt": "Imagine une négociation dans laquelle « l’inondation » est pertinent ; cherche un compromis."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "l’empreinte carbone",
+        "ar": "البصمة الكربونية",
+        "prompt": "Explique un enjeu de société en utilisant « l’empreinte carbone » et en distinguant causes et effets."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "la transition énergétique",
+        "ar": "التحول الطاقي",
+        "prompt": "Présente une alternative à une proposition en employant « la transition énergétique »."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "la déforestation",
+        "ar": "إزالة الغابات",
+        "prompt": "Compare les avantages et les inconvénients d’une décision liée à « la déforestation »."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "le réchauffement",
+        "ar": "الاحترار",
+        "prompt": "Formule une recommandation argumentée en utilisant « le réchauffement »."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "la préservation",
+        "ar": "الصون",
+        "prompt": "Défends une position dans un débat en employant « la préservation », puis formule une objection possible."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "la sobriété",
+        "ar": "ترشيد الاستهلاك",
+        "prompt": "Présente deux points de vue sur un sujet lié à « la sobriété » et justifie ton choix."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "la durabilité",
+        "ar": "الاستدامة",
+        "prompt": "Propose une mesure concrète et évalue ses limites en utilisant « la durabilité »."
+      },
+      {
+        "topic": "التعليم",
+        "cue": "la pédagogie",
+        "ar": "علم التربية",
+        "prompt": "Construis un argument nuancé avec « la pédagogie » et un exemple concret."
+      },
+      {
+        "topic": "التعليم",
+        "cue": "l’apprentissage",
+        "ar": "التعلم",
+        "prompt": "Imagine une négociation dans laquelle « l’apprentissage » est pertinent ; cherche un compromis."
+      },
+      {
+        "topic": "التعليم",
+        "cue": "l’évaluation",
+        "ar": "التقييم",
+        "prompt": "Explique un enjeu de société en utilisant « l’évaluation » et en distinguant causes et effets."
+      },
+      {
+        "topic": "التعليم",
+        "cue": "le programme",
+        "ar": "المنهج",
+        "prompt": "Présente une alternative à une proposition en employant « le programme »."
+      },
+      {
+        "topic": "التعليم",
+        "cue": "le décrochage scolaire",
+        "ar": "التسرب الدراسي",
+        "prompt": "Compare les avantages et les inconvénients d’une décision liée à « le décrochage scolaire »."
+      },
+      {
+        "topic": "التعليم",
+        "cue": "la bourse",
+        "ar": "المنحة",
+        "prompt": "Formule une recommandation argumentée en utilisant « la bourse »."
+      },
+      {
+        "topic": "التعليم",
+        "cue": "le cursus",
+        "ar": "المسار الدراسي",
+        "prompt": "Défends une position dans un débat en employant « le cursus », puis formule une objection possible."
+      },
+      {
+        "topic": "التعليم",
+        "cue": "l’orientation",
+        "ar": "التوجيه الدراسي",
+        "prompt": "Présente deux points de vue sur un sujet lié à « l’orientation » et justifie ton choix."
+      },
+      {
+        "topic": "التعليم",
+        "cue": "l’accompagnement",
+        "ar": "المرافقة والدعم",
+        "prompt": "Propose une mesure concrète et évalue ses limites en utilisant « l’accompagnement »."
+      },
+      {
+        "topic": "التعليم",
+        "cue": "la méthodologie",
+        "ar": "المنهجية",
+        "prompt": "Réponds à une critique de ton interlocuteur en intégrant « la méthodologie »."
+      },
+      {
+        "topic": "العمل",
+        "cue": "la négociation",
+        "ar": "التفاوض",
+        "prompt": "Imagine une négociation dans laquelle « la négociation » est pertinent ; cherche un compromis."
+      },
+      {
+        "topic": "العمل",
+        "cue": "la productivité",
+        "ar": "الإنتاجية",
+        "prompt": "Explique un enjeu de société en utilisant « la productivité » et en distinguant causes et effets."
+      },
+      {
+        "topic": "العمل",
+        "cue": "le télétravail",
+        "ar": "العمل عن بعد",
+        "prompt": "Présente une alternative à une proposition en employant « le télétravail »."
+      },
+      {
+        "topic": "العمل",
+        "cue": "la mobilité",
+        "ar": "الحركية",
+        "prompt": "Compare les avantages et les inconvénients d’une décision liée à « la mobilité »."
+      },
+      {
+        "topic": "العمل",
+        "cue": "la promotion",
+        "ar": "الترقية",
+        "prompt": "Formule une recommandation argumentée en utilisant « la promotion »."
+      },
+      {
+        "topic": "العمل",
+        "cue": "le recrutement",
+        "ar": "التوظيف",
+        "prompt": "Défends une position dans un débat en employant « le recrutement », puis formule une objection possible."
+      },
+      {
+        "topic": "العمل",
+        "cue": "le licenciement",
+        "ar": "الفصل من العمل",
+        "prompt": "Présente deux points de vue sur un sujet lié à « le licenciement » et justifie ton choix."
+      },
+      {
+        "topic": "العمل",
+        "cue": "la reconversion",
+        "ar": "تغيير المسار المهني",
+        "prompt": "Propose une mesure concrète et évalue ses limites en utilisant « la reconversion »."
+      },
+      {
+        "topic": "العمل",
+        "cue": "la rémunération",
+        "ar": "الأجر",
+        "prompt": "Réponds à une critique de ton interlocuteur en intégrant « la rémunération »."
+      },
+      {
+        "topic": "العمل",
+        "cue": "la polyvalence",
+        "ar": "تعدد المهارات",
+        "prompt": "Construis un argument nuancé avec « la polyvalence » et un exemple concret."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "la désinformation",
+        "ar": "التضليل الإعلامي",
+        "prompt": "Explique un enjeu de société en utilisant « la désinformation » et en distinguant causes et effets."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "la censure",
+        "ar": "الرقابة",
+        "prompt": "Présente une alternative à une proposition en employant « la censure »."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "la diffusion",
+        "ar": "البث",
+        "prompt": "Compare les avantages et les inconvénients d’une décision liée à « la diffusion »."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "la fiabilité",
+        "ar": "الموثوقية",
+        "prompt": "Formule une recommandation argumentée en utilisant « la fiabilité »."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "la confidentialité",
+        "ar": "السرية",
+        "prompt": "Défends une position dans un débat en employant « la confidentialité », puis formule une objection possible."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "la vie privée",
+        "ar": "الخصوصية",
+        "prompt": "Présente deux points de vue sur un sujet lié à « la vie privée » et justifie ton choix."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "la surveillance",
+        "ar": "المراقبة",
+        "prompt": "Propose une mesure concrète et évalue ses limites en utilisant « la surveillance »."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "le harcèlement",
+        "ar": "المضايقة",
+        "prompt": "Réponds à une critique de ton interlocuteur en intégrant « le harcèlement »."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "la modération",
+        "ar": "الإشراف على المحتوى",
+        "prompt": "Construis un argument nuancé avec « la modération » et un exemple concret."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "le droit d’auteur",
+        "ar": "حق المؤلف",
+        "prompt": "Imagine une négociation dans laquelle « le droit d’auteur » est pertinent ; cherche un compromis."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "la prévention",
+        "ar": "الوقاية",
+        "prompt": "Présente une alternative à une proposition en employant « la prévention »."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "le dépistage",
+        "ar": "الكشف المبكر",
+        "prompt": "Compare les avantages et les inconvénients d’une décision liée à « le dépistage »."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "le diagnostic",
+        "ar": "التشخيص",
+        "prompt": "Formule une recommandation argumentée en utilisant « le diagnostic »."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "le traitement",
+        "ar": "العلاج",
+        "prompt": "Défends une position dans un débat en employant « le traitement », puis formule une objection possible."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "la guérison",
+        "ar": "الشفاء",
+        "prompt": "Présente deux points de vue sur un sujet lié à « la guérison » et justifie ton choix."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "la dépendance",
+        "ar": "الاعتماد أو الإدمان",
+        "prompt": "Propose une mesure concrète et évalue ses limites en utilisant « la dépendance »."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "le bien-être",
+        "ar": "الرفاه",
+        "prompt": "Réponds à une critique de ton interlocuteur en intégrant « le bien-être »."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "l’épuisement",
+        "ar": "الإنهاك",
+        "prompt": "Construis un argument nuancé avec « l’épuisement » et un exemple concret."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "la consultation",
+        "ar": "الاستشارة",
+        "prompt": "Imagine une négociation dans laquelle « la consultation » est pertinent ; cherche un compromis."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "le remboursement des soins",
+        "ar": "تعويض تكاليف العلاج",
+        "prompt": "Explique un enjeu de société en utilisant « le remboursement des soins » et en distinguant causes et effets."
+      },
+      {
+        "topic": "القانون",
+        "cue": "la législation",
+        "ar": "التشريع",
+        "prompt": "Compare les avantages et les inconvénients d’une décision liée à « la législation »."
+      },
+      {
+        "topic": "القانون",
+        "cue": "le règlement",
+        "ar": "اللائحة",
+        "prompt": "Formule une recommandation argumentée en utilisant « le règlement »."
+      },
+      {
+        "topic": "القانون",
+        "cue": "l’obligation",
+        "ar": "الالتزام",
+        "prompt": "Défends une position dans un débat en employant « l’obligation », puis formule une objection possible."
+      },
+      {
+        "topic": "القانون",
+        "cue": "l’autorisation",
+        "ar": "الإذن",
+        "prompt": "Présente deux points de vue sur un sujet lié à « l’autorisation » et justifie ton choix."
+      },
+      {
+        "topic": "القانون",
+        "cue": "la sanction",
+        "ar": "العقوبة",
+        "prompt": "Propose une mesure concrète et évalue ses limites en utilisant « la sanction »."
+      },
+      {
+        "topic": "القانون",
+        "cue": "le recours",
+        "ar": "الطعن",
+        "prompt": "Réponds à une critique de ton interlocuteur en intégrant « le recours »."
+      },
+      {
+        "topic": "القانون",
+        "cue": "le litige",
+        "ar": "النزاع القانوني",
+        "prompt": "Construis un argument nuancé avec « le litige » et un exemple concret."
+      },
+      {
+        "topic": "القانون",
+        "cue": "la responsabilité civile",
+        "ar": "المسؤولية المدنية",
+        "prompt": "Imagine une négociation dans laquelle « la responsabilité civile » est pertinent ; cherche un compromis."
+      },
+      {
+        "topic": "القانون",
+        "cue": "la plainte pénale",
+        "ar": "الشكوى الجنائية",
+        "prompt": "Explique un enjeu de société en utilisant « la plainte pénale » et en distinguant causes et effets."
+      },
+      {
+        "topic": "القانون",
+        "cue": "la propriété",
+        "ar": "الملكية",
+        "prompt": "Présente une alternative à une proposition en employant « la propriété »."
+      },
+      {
+        "topic": "الروابط",
+        "cue": "en dépit de",
+        "ar": "على الرغم من",
+        "prompt": "Formule une recommandation argumentée en utilisant « en dépit de »."
+      },
+      {
+        "topic": "الروابط",
+        "cue": "à condition que",
+        "ar": "بشرط أن",
+        "prompt": "Défends une position dans un débat en employant « à condition que », puis formule une objection possible."
+      },
+      {
+        "topic": "الروابط",
+        "cue": "dans la mesure où",
+        "ar": "بقدر ما",
+        "prompt": "Présente deux points de vue sur un sujet lié à « dans la mesure où » et justifie ton choix."
+      },
+      {
+        "topic": "الروابط",
+        "cue": "en l’occurrence",
+        "ar": "في الحالة المعنية",
+        "prompt": "Propose une mesure concrète et évalue ses limites en utilisant « en l’occurrence »."
+      },
+      {
+        "topic": "الروابط",
+        "cue": "par conséquent",
+        "ar": "وبالتالي",
+        "prompt": "Réponds à une critique de ton interlocuteur en intégrant « par conséquent »."
+      },
+      {
+        "topic": "الروابط",
+        "cue": "à cet égard",
+        "ar": "في هذا الصدد",
+        "prompt": "Construis un argument nuancé avec « à cet égard » et un exemple concret."
+      },
+      {
+        "topic": "الروابط",
+        "cue": "à défaut de",
+        "ar": "في غياب",
+        "prompt": "Imagine une négociation dans laquelle « à défaut de » est pertinent ; cherche un compromis."
+      },
+      {
+        "topic": "الروابط",
+        "cue": "en vue de",
+        "ar": "بهدف",
+        "prompt": "Explique un enjeu de société en utilisant « en vue de » et en distinguant causes et effets."
+      },
+      {
+        "topic": "الروابط",
+        "cue": "quitte à",
+        "ar": "حتى لو تطلب الأمر",
+        "prompt": "Présente une alternative à une proposition en employant « quitte à »."
+      },
+      {
+        "topic": "الروابط",
+        "cue": "faute de",
+        "ar": "بسبب عدم توفر",
+        "prompt": "Compare les avantages et les inconvénients d’une décision liée à « faute de »."
+      }
+    ]
+  },
+  "C1": {
+    "vocab": [
+      {
+        "es": "la problématique",
+        "ar": "الإشكالية"
+      },
+      {
+        "es": "le cadre théorique",
+        "ar": "الإطار النظري"
+      },
+      {
+        "es": "le corpus",
+        "ar": "مجموعة النصوص البحثية"
+      },
+      {
+        "es": "la validité",
+        "ar": "الصلاحية"
+      },
+      {
+        "es": "la reproductibilité",
+        "ar": "قابلية إعادة الإنتاج"
+      },
+      {
+        "es": "le biais",
+        "ar": "التحيز"
+      },
+      {
+        "es": "l’échantillon",
+        "ar": "العينة"
+      },
+      {
+        "es": "la corrélation",
+        "ar": "الارتباط"
+      },
+      {
+        "es": "la causalité",
+        "ar": "العلاقة السببية"
+      },
+      {
+        "es": "la portée",
+        "ar": "نطاق الأثر"
+      },
+      {
+        "es": "la gouvernance",
+        "ar": "الحوكمة"
+      },
+      {
+        "es": "la transparence",
+        "ar": "الشفافية"
+      },
+      {
+        "es": "la redevabilité",
+        "ar": "المساءلة"
+      },
+      {
+        "es": "la concertation",
+        "ar": "التشاور"
+      },
+      {
+        "es": "le mandat",
+        "ar": "التفويض"
+      },
+      {
+        "es": "la subsidiarité",
+        "ar": "مبدأ إسناد القرار للمستوى الأقرب"
+      },
+      {
+        "es": "la régulation",
+        "ar": "التنظيم"
+      },
+      {
+        "es": "la décentralisation",
+        "ar": "اللامركزية"
+      },
+      {
+        "es": "la légitimité",
+        "ar": "الشرعية"
+      },
+      {
+        "es": "le contre-pouvoir",
+        "ar": "السلطة المضادة"
+      },
+      {
+        "es": "la remise en question",
+        "ar": "إعادة النظر"
+      },
+      {
+        "es": "le présupposé",
+        "ar": "الافتراض الضمني"
+      },
+      {
+        "es": "l’inférence",
+        "ar": "الاستدلال"
+      },
+      {
+        "es": "la plausibilité",
+        "ar": "المعقولية"
+      },
+      {
+        "es": "la cohérence",
+        "ar": "الاتساق"
+      },
+      {
+        "es": "la pertinence",
+        "ar": "الملاءمة"
+      },
+      {
+        "es": "la divergence",
+        "ar": "التباين"
+      },
+      {
+        "es": "l’ambivalence",
+        "ar": "ازدواج الموقف"
+      },
+      {
+        "es": "la réciprocité",
+        "ar": "التبادلية"
+      },
+      {
+        "es": "la répercussion",
+        "ar": "التداعي"
+      },
+      {
+        "es": "la redistribution",
+        "ar": "إعادة التوزيع"
+      },
+      {
+        "es": "la marginalisation",
+        "ar": "التهميش"
+      },
+      {
+        "es": "la stigmatisation",
+        "ar": "الوصم"
+      },
+      {
+        "es": "la gentrification",
+        "ar": "إحلال الفئات الميسورة في الأحياء"
+      },
+      {
+        "es": "la ségrégation",
+        "ar": "الفصل الاجتماعي"
+      },
+      {
+        "es": "l’émancipation",
+        "ar": "التحرر"
+      },
+      {
+        "es": "la fracture sociale",
+        "ar": "الانقسام الاجتماعي"
+      },
+      {
+        "es": "la vulnérabilité",
+        "ar": "قابلية التأثر"
+      },
+      {
+        "es": "l’accessibilité",
+        "ar": "إمكانية الوصول"
+      },
+      {
+        "es": "la représentativité",
+        "ar": "التمثيل الملائم"
+      },
+      {
+        "es": "la stratégie",
+        "ar": "الاستراتيجية"
+      },
+      {
+        "es": "le pilotage",
+        "ar": "إدارة التوجيه"
+      },
+      {
+        "es": "la mutualisation",
+        "ar": "تشارك الموارد"
+      },
+      {
+        "es": "l’arbitrage",
+        "ar": "المفاضلة أو التحكيم"
+      },
+      {
+        "es": "le levier",
+        "ar": "وسيلة التأثير"
+      },
+      {
+        "es": "la feuille de route",
+        "ar": "خارطة الطريق"
+      },
+      {
+        "es": "la pérennité",
+        "ar": "استمرارية البقاء"
+      },
+      {
+        "es": "l’optimisation",
+        "ar": "التحسين الأمثل"
+      },
+      {
+        "es": "la conformité",
+        "ar": "الامتثال"
+      },
+      {
+        "es": "la diligence",
+        "ar": "العناية الواجبة"
+      },
+      {
+        "es": "la modélisation",
+        "ar": "النمذجة"
+      },
+      {
+        "es": "la simulation",
+        "ar": "المحاكاة"
+      },
+      {
+        "es": "l’incertitude",
+        "ar": "عدم اليقين"
+      },
+      {
+        "es": "la robustesse",
+        "ar": "المتانة"
+      },
+      {
+        "es": "l’extrapolation",
+        "ar": "الاستقراء خارج النطاق"
+      },
+      {
+        "es": "la variabilité",
+        "ar": "التباين المتغير"
+      },
+      {
+        "es": "la résilience",
+        "ar": "القدرة على التعافي"
+      },
+      {
+        "es": "le seuil",
+        "ar": "العتبة"
+      },
+      {
+        "es": "la rétroaction",
+        "ar": "التغذية الراجعة"
+      },
+      {
+        "es": "le mécanisme",
+        "ar": "الآلية"
+      },
+      {
+        "es": "le patrimoine",
+        "ar": "التراث"
+      },
+      {
+        "es": "la transmission",
+        "ar": "نقل المعرفة"
+      },
+      {
+        "es": "l’appropriation",
+        "ar": "التملك أو التبني"
+      },
+      {
+        "es": "l’hybridation",
+        "ar": "التهجين"
+      },
+      {
+        "es": "la mise en scène",
+        "ar": "الإخراج المسرحي"
+      },
+      {
+        "es": "la réception critique",
+        "ar": "التلقي النقدي"
+      },
+      {
+        "es": "la représentation",
+        "ar": "التمثيل"
+      },
+      {
+        "es": "la mémoire collective",
+        "ar": "الذاكرة الجماعية"
+      },
+      {
+        "es": "l’altérité",
+        "ar": "الغيرية"
+      },
+      {
+        "es": "la contextualisation",
+        "ar": "وضع الشيء في سياقه"
+      },
+      {
+        "es": "la médiation",
+        "ar": "الوساطة"
+      },
+      {
+        "es": "le consensus",
+        "ar": "التوافق"
+      },
+      {
+        "es": "la souveraineté",
+        "ar": "السيادة"
+      },
+      {
+        "es": "la ratification",
+        "ar": "التصديق"
+      },
+      {
+        "es": "la coopération",
+        "ar": "التعاون"
+      },
+      {
+        "es": "la réciprocité diplomatique",
+        "ar": "المعاملة الدبلوماسية بالمثل"
+      },
+      {
+        "es": "la désescalade",
+        "ar": "خفض التصعيد"
+      },
+      {
+        "es": "la dissuasion",
+        "ar": "الردع"
+      },
+      {
+        "es": "le multilatéralisme",
+        "ar": "تعددية الأطراف"
+      },
+      {
+        "es": "le rapprochement",
+        "ar": "التقارب"
+      },
+      {
+        "es": "le consentement",
+        "ar": "الموافقة"
+      },
+      {
+        "es": "la déontologie",
+        "ar": "أخلاقيات المهنة"
+      },
+      {
+        "es": "la jurisprudence",
+        "ar": "الاجتهاد القضائي"
+      },
+      {
+        "es": "la proportionnalité",
+        "ar": "التناسب"
+      },
+      {
+        "es": "l’impartialité",
+        "ar": "الحياد"
+      },
+      {
+        "es": "l’intégrité",
+        "ar": "النزاهة"
+      },
+      {
+        "es": "la présomption",
+        "ar": "القرينة"
+      },
+      {
+        "es": "l’équité",
+        "ar": "الإنصاف"
+      },
+      {
+        "es": "la traçabilité",
+        "ar": "قابلية التتبع"
+      },
+      {
+        "es": "la réparation",
+        "ar": "جبر الضرر"
+      },
+      {
+        "es": "il n’en demeure pas moins que",
+        "ar": "ومع ذلك يبقى أن"
+      },
+      {
+        "es": "force est de constater que",
+        "ar": "لا بد من الإقرار بأن"
+      },
+      {
+        "es": "il convient de",
+        "ar": "ينبغي أن"
+      },
+      {
+        "es": "à plus forte raison",
+        "ar": "من باب أولى"
+      },
+      {
+        "es": "au demeurant",
+        "ar": "إضافة إلى ذلك"
+      },
+      {
+        "es": "le cas échéant",
+        "ar": "عند الاقتضاء"
+      },
+      {
+        "es": "à l’aune de",
+        "ar": "على ضوء"
+      },
+      {
+        "es": "en amont",
+        "ar": "في مرحلة سابقة"
+      },
+      {
+        "es": "en aval",
+        "ar": "في مرحلة لاحقة"
+      },
+      {
+        "es": "sous réserve de",
+        "ar": "رهناً بـ"
+      }
+    ],
+    "convo": [
+      {
+        "topic": "البحث",
+        "cue": "la problématique",
+        "ar": "الإشكالية",
+        "prompt": "Analyse un enjeu complexe en intégrant « la problématique » et précise les limites de ton raisonnement."
+      },
+      {
+        "topic": "البحث",
+        "cue": "le cadre théorique",
+        "ar": "الإطار النظري",
+        "prompt": "Dans un débat professionnel, explique l’intérêt de « le cadre théorique » tout en anticipant une objection."
+      },
+      {
+        "topic": "البحث",
+        "cue": "le corpus",
+        "ar": "مجموعة النصوص البحثية",
+        "prompt": "Présente une recommandation structurée en employant « le corpus » et explicite tes critères."
+      },
+      {
+        "topic": "البحث",
+        "cue": "la validité",
+        "ar": "الصلاحية",
+        "prompt": "Expose un désaccord de manière diplomatique en intégrant « la validité »."
+      },
+      {
+        "topic": "البحث",
+        "cue": "la reproductibilité",
+        "ar": "قابلية إعادة الإنتاج",
+        "prompt": "Distingue deux interprétations possibles d’une situation en utilisant « la reproductibilité »."
+      },
+      {
+        "topic": "البحث",
+        "cue": "le biais",
+        "ar": "التحيز",
+        "prompt": "Formule une hypothèse et précise les conditions de sa validité en employant « le biais »."
+      },
+      {
+        "topic": "البحث",
+        "cue": "l’échantillon",
+        "ar": "العينة",
+        "prompt": "Synthétise deux points de vue divergents en intégrant « l’échantillon »."
+      },
+      {
+        "topic": "البحث",
+        "cue": "la corrélation",
+        "ar": "الارتباط",
+        "prompt": "Prépare une réponse nuancée à une question difficile en utilisant « la corrélation »."
+      },
+      {
+        "topic": "البحث",
+        "cue": "la causalité",
+        "ar": "العلاقة السببية",
+        "prompt": "Évalue les conséquences à long terme d’une décision en employant « la causalité »."
+      },
+      {
+        "topic": "البحث",
+        "cue": "la portée",
+        "ar": "نطاق الأثر",
+        "prompt": "Explique une notion à un public non spécialiste en intégrant « la portée » dans ton propos."
+      },
+      {
+        "topic": "الحوكمة",
+        "cue": "la gouvernance",
+        "ar": "الحوكمة",
+        "prompt": "Dans un débat professionnel, explique l’intérêt de « la gouvernance » tout en anticipant une objection."
+      },
+      {
+        "topic": "الحوكمة",
+        "cue": "la transparence",
+        "ar": "الشفافية",
+        "prompt": "Présente une recommandation structurée en employant « la transparence » et explicite tes critères."
+      },
+      {
+        "topic": "الحوكمة",
+        "cue": "la redevabilité",
+        "ar": "المساءلة",
+        "prompt": "Expose un désaccord de manière diplomatique en intégrant « la redevabilité »."
+      },
+      {
+        "topic": "الحوكمة",
+        "cue": "la concertation",
+        "ar": "التشاور",
+        "prompt": "Distingue deux interprétations possibles d’une situation en utilisant « la concertation »."
+      },
+      {
+        "topic": "الحوكمة",
+        "cue": "le mandat",
+        "ar": "التفويض",
+        "prompt": "Formule une hypothèse et précise les conditions de sa validité en employant « le mandat »."
+      },
+      {
+        "topic": "الحوكمة",
+        "cue": "la subsidiarité",
+        "ar": "مبدأ إسناد القرار للمستوى الأقرب",
+        "prompt": "Synthétise deux points de vue divergents en intégrant « la subsidiarité »."
+      },
+      {
+        "topic": "الحوكمة",
+        "cue": "la régulation",
+        "ar": "التنظيم",
+        "prompt": "Prépare une réponse nuancée à une question difficile en utilisant « la régulation »."
+      },
+      {
+        "topic": "الحوكمة",
+        "cue": "la décentralisation",
+        "ar": "اللامركزية",
+        "prompt": "Évalue les conséquences à long terme d’une décision en employant « la décentralisation »."
+      },
+      {
+        "topic": "الحوكمة",
+        "cue": "la légitimité",
+        "ar": "الشرعية",
+        "prompt": "Explique une notion à un public non spécialiste en intégrant « la légitimité » dans ton propos."
+      },
+      {
+        "topic": "الحوكمة",
+        "cue": "le contre-pouvoir",
+        "ar": "السلطة المضادة",
+        "prompt": "Analyse un enjeu complexe en intégrant « le contre-pouvoir » et précise les limites de ton raisonnement."
+      },
+      {
+        "topic": "التحليل",
+        "cue": "la remise en question",
+        "ar": "إعادة النظر",
+        "prompt": "Présente une recommandation structurée en employant « la remise en question » et explicite tes critères."
+      },
+      {
+        "topic": "التحليل",
+        "cue": "le présupposé",
+        "ar": "الافتراض الضمني",
+        "prompt": "Expose un désaccord de manière diplomatique en intégrant « le présupposé »."
+      },
+      {
+        "topic": "التحليل",
+        "cue": "l’inférence",
+        "ar": "الاستدلال",
+        "prompt": "Distingue deux interprétations possibles d’une situation en utilisant « l’inférence »."
+      },
+      {
+        "topic": "التحليل",
+        "cue": "la plausibilité",
+        "ar": "المعقولية",
+        "prompt": "Formule une hypothèse et précise les conditions de sa validité en employant « la plausibilité »."
+      },
+      {
+        "topic": "التحليل",
+        "cue": "la cohérence",
+        "ar": "الاتساق",
+        "prompt": "Synthétise deux points de vue divergents en intégrant « la cohérence »."
+      },
+      {
+        "topic": "التحليل",
+        "cue": "la pertinence",
+        "ar": "الملاءمة",
+        "prompt": "Prépare une réponse nuancée à une question difficile en utilisant « la pertinence »."
+      },
+      {
+        "topic": "التحليل",
+        "cue": "la divergence",
+        "ar": "التباين",
+        "prompt": "Évalue les conséquences à long terme d’une décision en employant « la divergence »."
+      },
+      {
+        "topic": "التحليل",
+        "cue": "l’ambivalence",
+        "ar": "ازدواج الموقف",
+        "prompt": "Explique une notion à un public non spécialiste en intégrant « l’ambivalence » dans ton propos."
+      },
+      {
+        "topic": "التحليل",
+        "cue": "la réciprocité",
+        "ar": "التبادلية",
+        "prompt": "Analyse un enjeu complexe en intégrant « la réciprocité » et précise les limites de ton raisonnement."
+      },
+      {
+        "topic": "التحليل",
+        "cue": "la répercussion",
+        "ar": "التداعي",
+        "prompt": "Dans un débat professionnel, explique l’intérêt de « la répercussion » tout en anticipant une objection."
+      },
+      {
+        "topic": "السياسة الاجتماعية",
+        "cue": "la redistribution",
+        "ar": "إعادة التوزيع",
+        "prompt": "Expose un désaccord de manière diplomatique en intégrant « la redistribution »."
+      },
+      {
+        "topic": "السياسة الاجتماعية",
+        "cue": "la marginalisation",
+        "ar": "التهميش",
+        "prompt": "Distingue deux interprétations possibles d’une situation en utilisant « la marginalisation »."
+      },
+      {
+        "topic": "السياسة الاجتماعية",
+        "cue": "la stigmatisation",
+        "ar": "الوصم",
+        "prompt": "Formule une hypothèse et précise les conditions de sa validité en employant « la stigmatisation »."
+      },
+      {
+        "topic": "السياسة الاجتماعية",
+        "cue": "la gentrification",
+        "ar": "إحلال الفئات الميسورة في الأحياء",
+        "prompt": "Synthétise deux points de vue divergents en intégrant « la gentrification »."
+      },
+      {
+        "topic": "السياسة الاجتماعية",
+        "cue": "la ségrégation",
+        "ar": "الفصل الاجتماعي",
+        "prompt": "Prépare une réponse nuancée à une question difficile en utilisant « la ségrégation »."
+      },
+      {
+        "topic": "السياسة الاجتماعية",
+        "cue": "l’émancipation",
+        "ar": "التحرر",
+        "prompt": "Évalue les conséquences à long terme d’une décision en employant « l’émancipation »."
+      },
+      {
+        "topic": "السياسة الاجتماعية",
+        "cue": "la fracture sociale",
+        "ar": "الانقسام الاجتماعي",
+        "prompt": "Explique une notion à un public non spécialiste en intégrant « la fracture sociale » dans ton propos."
+      },
+      {
+        "topic": "السياسة الاجتماعية",
+        "cue": "la vulnérabilité",
+        "ar": "قابلية التأثر",
+        "prompt": "Analyse un enjeu complexe en intégrant « la vulnérabilité » et précise les limites de ton raisonnement."
+      },
+      {
+        "topic": "السياسة الاجتماعية",
+        "cue": "l’accessibilité",
+        "ar": "إمكانية الوصول",
+        "prompt": "Dans un débat professionnel, explique l’intérêt de « l’accessibilité » tout en anticipant une objection."
+      },
+      {
+        "topic": "السياسة الاجتماعية",
+        "cue": "la représentativité",
+        "ar": "التمثيل الملائم",
+        "prompt": "Présente une recommandation structurée en employant « la représentativité » et explicite tes critères."
+      },
+      {
+        "topic": "الإدارة",
+        "cue": "la stratégie",
+        "ar": "الاستراتيجية",
+        "prompt": "Distingue deux interprétations possibles d’une situation en utilisant « la stratégie »."
+      },
+      {
+        "topic": "الإدارة",
+        "cue": "le pilotage",
+        "ar": "إدارة التوجيه",
+        "prompt": "Formule une hypothèse et précise les conditions de sa validité en employant « le pilotage »."
+      },
+      {
+        "topic": "الإدارة",
+        "cue": "la mutualisation",
+        "ar": "تشارك الموارد",
+        "prompt": "Synthétise deux points de vue divergents en intégrant « la mutualisation »."
+      },
+      {
+        "topic": "الإدارة",
+        "cue": "l’arbitrage",
+        "ar": "المفاضلة أو التحكيم",
+        "prompt": "Prépare une réponse nuancée à une question difficile en utilisant « l’arbitrage »."
+      },
+      {
+        "topic": "الإدارة",
+        "cue": "le levier",
+        "ar": "وسيلة التأثير",
+        "prompt": "Évalue les conséquences à long terme d’une décision en employant « le levier »."
+      },
+      {
+        "topic": "الإدارة",
+        "cue": "la feuille de route",
+        "ar": "خارطة الطريق",
+        "prompt": "Explique une notion à un public non spécialiste en intégrant « la feuille de route » dans ton propos."
+      },
+      {
+        "topic": "الإدارة",
+        "cue": "la pérennité",
+        "ar": "استمرارية البقاء",
+        "prompt": "Analyse un enjeu complexe en intégrant « la pérennité » et précise les limites de ton raisonnement."
+      },
+      {
+        "topic": "الإدارة",
+        "cue": "l’optimisation",
+        "ar": "التحسين الأمثل",
+        "prompt": "Dans un débat professionnel, explique l’intérêt de « l’optimisation » tout en anticipant une objection."
+      },
+      {
+        "topic": "الإدارة",
+        "cue": "la conformité",
+        "ar": "الامتثال",
+        "prompt": "Présente une recommandation structurée en employant « la conformité » et explicite tes critères."
+      },
+      {
+        "topic": "الإدارة",
+        "cue": "la diligence",
+        "ar": "العناية الواجبة",
+        "prompt": "Expose un désaccord de manière diplomatique en intégrant « la diligence »."
+      },
+      {
+        "topic": "العلوم",
+        "cue": "la modélisation",
+        "ar": "النمذجة",
+        "prompt": "Formule une hypothèse et précise les conditions de sa validité en employant « la modélisation »."
+      },
+      {
+        "topic": "العلوم",
+        "cue": "la simulation",
+        "ar": "المحاكاة",
+        "prompt": "Synthétise deux points de vue divergents en intégrant « la simulation »."
+      },
+      {
+        "topic": "العلوم",
+        "cue": "l’incertitude",
+        "ar": "عدم اليقين",
+        "prompt": "Prépare une réponse nuancée à une question difficile en utilisant « l’incertitude »."
+      },
+      {
+        "topic": "العلوم",
+        "cue": "la robustesse",
+        "ar": "المتانة",
+        "prompt": "Évalue les conséquences à long terme d’une décision en employant « la robustesse »."
+      },
+      {
+        "topic": "العلوم",
+        "cue": "l’extrapolation",
+        "ar": "الاستقراء خارج النطاق",
+        "prompt": "Explique une notion à un public non spécialiste en intégrant « l’extrapolation » dans ton propos."
+      },
+      {
+        "topic": "العلوم",
+        "cue": "la variabilité",
+        "ar": "التباين المتغير",
+        "prompt": "Analyse un enjeu complexe en intégrant « la variabilité » et précise les limites de ton raisonnement."
+      },
+      {
+        "topic": "العلوم",
+        "cue": "la résilience",
+        "ar": "القدرة على التعافي",
+        "prompt": "Dans un débat professionnel, explique l’intérêt de « la résilience » tout en anticipant une objection."
+      },
+      {
+        "topic": "العلوم",
+        "cue": "le seuil",
+        "ar": "العتبة",
+        "prompt": "Présente une recommandation structurée en employant « le seuil » et explicite tes critères."
+      },
+      {
+        "topic": "العلوم",
+        "cue": "la rétroaction",
+        "ar": "التغذية الراجعة",
+        "prompt": "Expose un désaccord de manière diplomatique en intégrant « la rétroaction »."
+      },
+      {
+        "topic": "العلوم",
+        "cue": "le mécanisme",
+        "ar": "الآلية",
+        "prompt": "Distingue deux interprétations possibles d’une situation en utilisant « le mécanisme »."
+      },
+      {
+        "topic": "الثقافة",
+        "cue": "le patrimoine",
+        "ar": "التراث",
+        "prompt": "Synthétise deux points de vue divergents en intégrant « le patrimoine »."
+      },
+      {
+        "topic": "الثقافة",
+        "cue": "la transmission",
+        "ar": "نقل المعرفة",
+        "prompt": "Prépare une réponse nuancée à une question difficile en utilisant « la transmission »."
+      },
+      {
+        "topic": "الثقافة",
+        "cue": "l’appropriation",
+        "ar": "التملك أو التبني",
+        "prompt": "Évalue les conséquences à long terme d’une décision en employant « l’appropriation »."
+      },
+      {
+        "topic": "الثقافة",
+        "cue": "l’hybridation",
+        "ar": "التهجين",
+        "prompt": "Explique une notion à un public non spécialiste en intégrant « l’hybridation » dans ton propos."
+      },
+      {
+        "topic": "الثقافة",
+        "cue": "la mise en scène",
+        "ar": "الإخراج المسرحي",
+        "prompt": "Analyse un enjeu complexe en intégrant « la mise en scène » et précise les limites de ton raisonnement."
+      },
+      {
+        "topic": "الثقافة",
+        "cue": "la réception critique",
+        "ar": "التلقي النقدي",
+        "prompt": "Dans un débat professionnel, explique l’intérêt de « la réception critique » tout en anticipant une objection."
+      },
+      {
+        "topic": "الثقافة",
+        "cue": "la représentation",
+        "ar": "التمثيل",
+        "prompt": "Présente une recommandation structurée en employant « la représentation » et explicite tes critères."
+      },
+      {
+        "topic": "الثقافة",
+        "cue": "la mémoire collective",
+        "ar": "الذاكرة الجماعية",
+        "prompt": "Expose un désaccord de manière diplomatique en intégrant « la mémoire collective »."
+      },
+      {
+        "topic": "الثقافة",
+        "cue": "l’altérité",
+        "ar": "الغيرية",
+        "prompt": "Distingue deux interprétations possibles d’une situation en utilisant « l’altérité »."
+      },
+      {
+        "topic": "الثقافة",
+        "cue": "la contextualisation",
+        "ar": "وضع الشيء في سياقه",
+        "prompt": "Formule une hypothèse et précise les conditions de sa validité en employant « la contextualisation »."
+      },
+      {
+        "topic": "الدبلوماسية",
+        "cue": "la médiation",
+        "ar": "الوساطة",
+        "prompt": "Prépare une réponse nuancée à une question difficile en utilisant « la médiation »."
+      },
+      {
+        "topic": "الدبلوماسية",
+        "cue": "le consensus",
+        "ar": "التوافق",
+        "prompt": "Évalue les conséquences à long terme d’une décision en employant « le consensus »."
+      },
+      {
+        "topic": "الدبلوماسية",
+        "cue": "la souveraineté",
+        "ar": "السيادة",
+        "prompt": "Explique une notion à un public non spécialiste en intégrant « la souveraineté » dans ton propos."
+      },
+      {
+        "topic": "الدبلوماسية",
+        "cue": "la ratification",
+        "ar": "التصديق",
+        "prompt": "Analyse un enjeu complexe en intégrant « la ratification » et précise les limites de ton raisonnement."
+      },
+      {
+        "topic": "الدبلوماسية",
+        "cue": "la coopération",
+        "ar": "التعاون",
+        "prompt": "Dans un débat professionnel, explique l’intérêt de « la coopération » tout en anticipant une objection."
+      },
+      {
+        "topic": "الدبلوماسية",
+        "cue": "la réciprocité diplomatique",
+        "ar": "المعاملة الدبلوماسية بالمثل",
+        "prompt": "Présente une recommandation structurée en employant « la réciprocité diplomatique » et explicite tes critères."
+      },
+      {
+        "topic": "الدبلوماسية",
+        "cue": "la désescalade",
+        "ar": "خفض التصعيد",
+        "prompt": "Expose un désaccord de manière diplomatique en intégrant « la désescalade »."
+      },
+      {
+        "topic": "الدبلوماسية",
+        "cue": "la dissuasion",
+        "ar": "الردع",
+        "prompt": "Distingue deux interprétations possibles d’une situation en utilisant « la dissuasion »."
+      },
+      {
+        "topic": "الدبلوماسية",
+        "cue": "le multilatéralisme",
+        "ar": "تعددية الأطراف",
+        "prompt": "Formule une hypothèse et précise les conditions de sa validité en employant « le multilatéralisme »."
+      },
+      {
+        "topic": "الدبلوماسية",
+        "cue": "le rapprochement",
+        "ar": "التقارب",
+        "prompt": "Synthétise deux points de vue divergents en intégrant « le rapprochement »."
+      },
+      {
+        "topic": "القانون والأخلاق",
+        "cue": "le consentement",
+        "ar": "الموافقة",
+        "prompt": "Évalue les conséquences à long terme d’une décision en employant « le consentement »."
+      },
+      {
+        "topic": "القانون والأخلاق",
+        "cue": "la déontologie",
+        "ar": "أخلاقيات المهنة",
+        "prompt": "Explique une notion à un public non spécialiste en intégrant « la déontologie » dans ton propos."
+      },
+      {
+        "topic": "القانون والأخلاق",
+        "cue": "la jurisprudence",
+        "ar": "الاجتهاد القضائي",
+        "prompt": "Analyse un enjeu complexe en intégrant « la jurisprudence » et précise les limites de ton raisonnement."
+      },
+      {
+        "topic": "القانون والأخلاق",
+        "cue": "la proportionnalité",
+        "ar": "التناسب",
+        "prompt": "Dans un débat professionnel, explique l’intérêt de « la proportionnalité » tout en anticipant une objection."
+      },
+      {
+        "topic": "القانون والأخلاق",
+        "cue": "l’impartialité",
+        "ar": "الحياد",
+        "prompt": "Présente une recommandation structurée en employant « l’impartialité » et explicite tes critères."
+      },
+      {
+        "topic": "القانون والأخلاق",
+        "cue": "l’intégrité",
+        "ar": "النزاهة",
+        "prompt": "Expose un désaccord de manière diplomatique en intégrant « l’intégrité »."
+      },
+      {
+        "topic": "القانون والأخلاق",
+        "cue": "la présomption",
+        "ar": "القرينة",
+        "prompt": "Distingue deux interprétations possibles d’une situation en utilisant « la présomption »."
+      },
+      {
+        "topic": "القانون والأخلاق",
+        "cue": "l’équité",
+        "ar": "الإنصاف",
+        "prompt": "Formule une hypothèse et précise les conditions de sa validité en employant « l’équité »."
+      },
+      {
+        "topic": "القانون والأخلاق",
+        "cue": "la traçabilité",
+        "ar": "قابلية التتبع",
+        "prompt": "Synthétise deux points de vue divergents en intégrant « la traçabilité »."
+      },
+      {
+        "topic": "القانون والأخلاق",
+        "cue": "la réparation",
+        "ar": "جبر الضرر",
+        "prompt": "Prépare une réponse nuancée à une question difficile en utilisant « la réparation »."
+      },
+      {
+        "topic": "التعبير المتقدم",
+        "cue": "il n’en demeure pas moins que",
+        "ar": "ومع ذلك يبقى أن",
+        "prompt": "Explique une notion à un public non spécialiste en intégrant « il n’en demeure pas moins que » dans ton propos."
+      },
+      {
+        "topic": "التعبير المتقدم",
+        "cue": "force est de constater que",
+        "ar": "لا بد من الإقرار بأن",
+        "prompt": "Analyse un enjeu complexe en intégrant « force est de constater que » et précise les limites de ton raisonnement."
+      },
+      {
+        "topic": "التعبير المتقدم",
+        "cue": "il convient de",
+        "ar": "ينبغي أن",
+        "prompt": "Dans un débat professionnel, explique l’intérêt de « il convient de » tout en anticipant une objection."
+      },
+      {
+        "topic": "التعبير المتقدم",
+        "cue": "à plus forte raison",
+        "ar": "من باب أولى",
+        "prompt": "Présente une recommandation structurée en employant « à plus forte raison » et explicite tes critères."
+      },
+      {
+        "topic": "التعبير المتقدم",
+        "cue": "au demeurant",
+        "ar": "إضافة إلى ذلك",
+        "prompt": "Expose un désaccord de manière diplomatique en intégrant « au demeurant »."
+      },
+      {
+        "topic": "التعبير المتقدم",
+        "cue": "le cas échéant",
+        "ar": "عند الاقتضاء",
+        "prompt": "Distingue deux interprétations possibles d’une situation en utilisant « le cas échéant »."
+      },
+      {
+        "topic": "التعبير المتقدم",
+        "cue": "à l’aune de",
+        "ar": "على ضوء",
+        "prompt": "Formule une hypothèse et précise les conditions de sa validité en employant « à l’aune de »."
+      },
+      {
+        "topic": "التعبير المتقدم",
+        "cue": "en amont",
+        "ar": "في مرحلة سابقة",
+        "prompt": "Synthétise deux points de vue divergents en intégrant « en amont »."
+      },
+      {
+        "topic": "التعبير المتقدم",
+        "cue": "en aval",
+        "ar": "في مرحلة لاحقة",
+        "prompt": "Prépare une réponse nuancée à une question difficile en utilisant « en aval »."
+      },
+      {
+        "topic": "التعبير المتقدم",
+        "cue": "sous réserve de",
+        "ar": "رهناً بـ",
+        "prompt": "Évalue les conséquences à long terme d’une décision en employant « sous réserve de »."
+      }
+    ]
+  },
+  "C2": {
+    "vocab": [
+      {
+        "es": "l’antiphrase",
+        "ar": "التعبير بعكس المقصود"
+      },
+      {
+        "es": "l’euphémisme",
+        "ar": "التلطيف اللفظي"
+      },
+      {
+        "es": "la litote",
+        "ar": "التقليل لإفادة معنى أقوى"
+      },
+      {
+        "es": "l’hyperbole",
+        "ar": "المبالغة"
+      },
+      {
+        "es": "la métonymie",
+        "ar": "المجاز المرسل"
+      },
+      {
+        "es": "la synecdoque",
+        "ar": "المجاز بعلاقة الجزء والكل"
+      },
+      {
+        "es": "le chiasme",
+        "ar": "التقابل المعكوس"
+      },
+      {
+        "es": "la prétérition",
+        "ar": "ذكر الشيء بادعاء السكوت عنه"
+      },
+      {
+        "es": "l’anaphore",
+        "ar": "التكرار الاستهلالي"
+      },
+      {
+        "es": "l’oxymore",
+        "ar": "الجمع بين لفظين متضادين"
+      },
+      {
+        "es": "l’aporie",
+        "ar": "مأزق منطقي"
+      },
+      {
+        "es": "le sophisme",
+        "ar": "المغالطة"
+      },
+      {
+        "es": "le syllogisme",
+        "ar": "القياس المنطقي"
+      },
+      {
+        "es": "la tautologie",
+        "ar": "التكرار المنطقي"
+      },
+      {
+        "es": "l’antinomie",
+        "ar": "التعارض المبدئي"
+      },
+      {
+        "es": "l’heuristique",
+        "ar": "الاستدلال الاستكشافي"
+      },
+      {
+        "es": "la conjecture",
+        "ar": "التخمين النظري"
+      },
+      {
+        "es": "le corollaire",
+        "ar": "النتيجة الملازمة"
+      },
+      {
+        "es": "la contingence",
+        "ar": "عدم الحتمية"
+      },
+      {
+        "es": "l’axiome",
+        "ar": "المسلّمة"
+      },
+      {
+        "es": "l’épistémologie",
+        "ar": "نظرية المعرفة"
+      },
+      {
+        "es": "l’ontologie",
+        "ar": "علم الوجود"
+      },
+      {
+        "es": "la téléologie",
+        "ar": "الغائية"
+      },
+      {
+        "es": "le déterminisme",
+        "ar": "الحتمية"
+      },
+      {
+        "es": "l’immanence",
+        "ar": "المحايثة"
+      },
+      {
+        "es": "la transcendance",
+        "ar": "التعالي"
+      },
+      {
+        "es": "la dialectique",
+        "ar": "الجدلية"
+      },
+      {
+        "es": "le pragmatisme",
+        "ar": "البراغماتية"
+      },
+      {
+        "es": "la phénoménologie",
+        "ar": "علم الظواهر"
+      },
+      {
+        "es": "le nihilisme",
+        "ar": "العدمية"
+      },
+      {
+        "es": "la polysémie",
+        "ar": "تعدد المعاني"
+      },
+      {
+        "es": "l’implicite",
+        "ar": "المعنى الضمني"
+      },
+      {
+        "es": "la connotation",
+        "ar": "الإيحاء الدلالي"
+      },
+      {
+        "es": "la dénotation",
+        "ar": "الدلالة المباشرة"
+      },
+      {
+        "es": "l’intertextualité",
+        "ar": "التناص"
+      },
+      {
+        "es": "la focalisation",
+        "ar": "التبئير السردي"
+      },
+      {
+        "es": "la digression",
+        "ar": "الاستطراد"
+      },
+      {
+        "es": "la prosodie",
+        "ar": "الإيقاع والنبر"
+      },
+      {
+        "es": "le registre soutenu",
+        "ar": "السجل اللغوي الراقي"
+      },
+      {
+        "es": "l’idiolecte",
+        "ar": "الأسلوب اللغوي الفردي"
+      },
+      {
+        "es": "mettre les bouchées doubles",
+        "ar": "يضاعف جهده"
+      },
+      {
+        "es": "tirer son épingle du jeu",
+        "ar": "يخرج من الموقف بنجاح"
+      },
+      {
+        "es": "mettre de l’eau dans son vin",
+        "ar": "يخفف من تشدده"
+      },
+      {
+        "es": "prendre le contre-pied",
+        "ar": "يتخذ موقفاً معاكساً"
+      },
+      {
+        "es": "couper court à",
+        "ar": "يضع حداً سريعاً لـ"
+      },
+      {
+        "es": "mener en bateau",
+        "ar": "يخدع شخصاً"
+      },
+      {
+        "es": "mettre la puce à l’oreille",
+        "ar": "يثير الشك"
+      },
+      {
+        "es": "tenir la dragée haute",
+        "ar": "يقف نداً قوياً"
+      },
+      {
+        "es": "faire la part des choses",
+        "ar": "يميّز بين الأمور"
+      },
+      {
+        "es": "avoir voix au chapitre",
+        "ar": "يكون له رأي مسموع"
+      },
+      {
+        "es": "circonspect",
+        "ar": "حذر ومتأن"
+      },
+      {
+        "es": "vétilleux",
+        "ar": "شديد التدقيق في الصغائر"
+      },
+      {
+        "es": "péremptoire",
+        "ar": "جازم لا يقبل الاعتراض"
+      },
+      {
+        "es": "lacunaire",
+        "ar": "ناقص أو مليء بالثغرات"
+      },
+      {
+        "es": "ubiquitaire",
+        "ar": "موجود في كل مكان"
+      },
+      {
+        "es": "équivoque",
+        "ar": "ملتبس"
+      },
+      {
+        "es": "fallacieux",
+        "ar": "مضلل"
+      },
+      {
+        "es": "subreptice",
+        "ar": "خفي أو متسلل"
+      },
+      {
+        "es": "prégnant",
+        "ar": "شديد الحضور والتأثير"
+      },
+      {
+        "es": "inéluctable",
+        "ar": "لا مفر منه"
+      },
+      {
+        "es": "l’anomie",
+        "ar": "تفكك المعايير الاجتماعية"
+      },
+      {
+        "es": "la doxa",
+        "ar": "الرأي الشائع السائد"
+      },
+      {
+        "es": "la marchandisation",
+        "ar": "تحويل الشيء إلى سلعة"
+      },
+      {
+        "es": "la réification",
+        "ar": "التشييء"
+      },
+      {
+        "es": "la normalisation",
+        "ar": "التوحيد المعياري"
+      },
+      {
+        "es": "la polarisation",
+        "ar": "الاستقطاب"
+      },
+      {
+        "es": "le cloisonnement",
+        "ar": "العزل بين المجالات"
+      },
+      {
+        "es": "l’ostracisme",
+        "ar": "النبذ الاجتماعي"
+      },
+      {
+        "es": "le corporatisme",
+        "ar": "النزعة الفئوية المهنية"
+      },
+      {
+        "es": "la patrimonialisation",
+        "ar": "إضفاء صفة التراث"
+      },
+      {
+        "es": "la caducité",
+        "ar": "سقوط المفعول"
+      },
+      {
+        "es": "l’irrecevabilité",
+        "ar": "عدم قبول الدعوى"
+      },
+      {
+        "es": "la forclusion",
+        "ar": "سقوط الحق في الإجراء بانقضاء الأجل"
+      },
+      {
+        "es": "la dérogation",
+        "ar": "الاستثناء من القاعدة"
+      },
+      {
+        "es": "l’abrogation",
+        "ar": "إلغاء التشريع"
+      },
+      {
+        "es": "l’usufruit",
+        "ar": "حق الانتفاع"
+      },
+      {
+        "es": "la prérogative",
+        "ar": "الصلاحية الخاصة"
+      },
+      {
+        "es": "l’injonction",
+        "ar": "الأمر الملزم"
+      },
+      {
+        "es": "la collusion",
+        "ar": "التواطؤ"
+      },
+      {
+        "es": "la prévarication",
+        "ar": "إخلال الموظف بواجباته"
+      },
+      {
+        "es": "l’hétérogénéité",
+        "ar": "عدم التجانس"
+      },
+      {
+        "es": "la concomitance",
+        "ar": "التزامن"
+      },
+      {
+        "es": "la dichotomie",
+        "ar": "الثنائية التقسيمية"
+      },
+      {
+        "es": "la hiérarchisation",
+        "ar": "الترتيب الهرمي"
+      },
+      {
+        "es": "la récursivité",
+        "ar": "الاستدعاء الذاتي"
+      },
+      {
+        "es": "la discontinuité",
+        "ar": "الانقطاع"
+      },
+      {
+        "es": "la stratification",
+        "ar": "التطبق"
+      },
+      {
+        "es": "l’agrégation",
+        "ar": "التجميع"
+      },
+      {
+        "es": "la granularité",
+        "ar": "درجة التفصيل"
+      },
+      {
+        "es": "la non-linéarité",
+        "ar": "اللاخطية"
+      },
+      {
+        "es": "à tout le moins",
+        "ar": "على أقل تقدير"
+      },
+      {
+        "es": "tant s’en faut",
+        "ar": "بل بعيد كل البعد"
+      },
+      {
+        "es": "quoi qu’il en soit",
+        "ar": "أياً يكن الأمر"
+      },
+      {
+        "es": "pour peu que",
+        "ar": "شريطة قدر يسير من"
+      },
+      {
+        "es": "nonobstant",
+        "ar": "على الرغم من"
+      },
+      {
+        "es": "à rebours de",
+        "ar": "عكس اتجاه"
+      },
+      {
+        "es": "à l’insu de",
+        "ar": "دون علم"
+      },
+      {
+        "es": "en filigrane",
+        "ar": "بشكل ضمني خفي"
+      },
+      {
+        "es": "de surcroît",
+        "ar": "علاوة على ذلك"
+      },
+      {
+        "es": "à juste titre",
+        "ar": "عن حق"
+      }
+    ],
+    "convo": [
+      {
+        "topic": "البلاغة",
+        "cue": "l’antiphrase",
+        "ar": "التعبير بعكس المقصود",
+        "prompt": "Construis une argumentation subtile en utilisant « l’antiphrase », puis explicite une limite implicite."
+      },
+      {
+        "topic": "البلاغة",
+        "cue": "l’euphémisme",
+        "ar": "التلطيف اللفظي",
+        "prompt": "Reformule une idée complexe pour deux publics différents en employant « l’euphémisme »."
+      },
+      {
+        "topic": "البلاغة",
+        "cue": "la litote",
+        "ar": "التقليل لإفادة معنى أقوى",
+        "prompt": "Critique un raisonnement trop catégorique en intégrant « la litote » et en proposant une distinction."
+      },
+      {
+        "topic": "البلاغة",
+        "cue": "l’hyperbole",
+        "ar": "المبالغة",
+        "prompt": "Imagine un dialogue où « l’hyperbole » est pertinent et adapte le registre à ton interlocuteur."
+      },
+      {
+        "topic": "البلاغة",
+        "cue": "la métonymie",
+        "ar": "المجاز المرسل",
+        "prompt": "Développe une interprétation nuancée en employant « la métonymie » et réfute une lecture simpliste."
+      },
+      {
+        "topic": "البلاغة",
+        "cue": "la synecdoque",
+        "ar": "المجاز بعلاقة الجزء والكل",
+        "prompt": "Présente une objection de fond en utilisant « la synecdoque », sans caricaturer la position adverse."
+      },
+      {
+        "topic": "البلاغة",
+        "cue": "le chiasme",
+        "ar": "التقابل المعكوس",
+        "prompt": "Illustre le sens ou la fonction de « le chiasme » par un exemple précis, puis analyse-le."
+      },
+      {
+        "topic": "البلاغة",
+        "cue": "la prétérition",
+        "ar": "ذكر الشيء بادعاء السكوت عنه",
+        "prompt": "Élabore une synthèse critique avec « la prétérition » et explicite les présupposés de ton propos."
+      },
+      {
+        "topic": "البلاغة",
+        "cue": "l’anaphore",
+        "ar": "التكرار الاستهلالي",
+        "prompt": "Construis une réponse persuasive en employant « l’anaphore » et en modulant le degré de certitude."
+      },
+      {
+        "topic": "البلاغة",
+        "cue": "l’oxymore",
+        "ar": "الجمع بين لفظين متضادين",
+        "prompt": "Fais une intervention orale structurée en utilisant « l’oxymore », avec une conclusion qui nuance ton propos."
+      },
+      {
+        "topic": "المنطق",
+        "cue": "l’aporie",
+        "ar": "مأزق منطقي",
+        "prompt": "Reformule une idée complexe pour deux publics différents en employant « l’aporie »."
+      },
+      {
+        "topic": "المنطق",
+        "cue": "le sophisme",
+        "ar": "المغالطة",
+        "prompt": "Critique un raisonnement trop catégorique en intégrant « le sophisme » et en proposant une distinction."
+      },
+      {
+        "topic": "المنطق",
+        "cue": "le syllogisme",
+        "ar": "القياس المنطقي",
+        "prompt": "Imagine un dialogue où « le syllogisme » est pertinent et adapte le registre à ton interlocuteur."
+      },
+      {
+        "topic": "المنطق",
+        "cue": "la tautologie",
+        "ar": "التكرار المنطقي",
+        "prompt": "Développe une interprétation nuancée en employant « la tautologie » et réfute une lecture simpliste."
+      },
+      {
+        "topic": "المنطق",
+        "cue": "l’antinomie",
+        "ar": "التعارض المبدئي",
+        "prompt": "Présente une objection de fond en utilisant « l’antinomie », sans caricaturer la position adverse."
+      },
+      {
+        "topic": "المنطق",
+        "cue": "l’heuristique",
+        "ar": "الاستدلال الاستكشافي",
+        "prompt": "Illustre le sens ou la fonction de « l’heuristique » par un exemple précis, puis analyse-le."
+      },
+      {
+        "topic": "المنطق",
+        "cue": "la conjecture",
+        "ar": "التخمين النظري",
+        "prompt": "Élabore une synthèse critique avec « la conjecture » et explicite les présupposés de ton propos."
+      },
+      {
+        "topic": "المنطق",
+        "cue": "le corollaire",
+        "ar": "النتيجة الملازمة",
+        "prompt": "Construis une réponse persuasive en employant « le corollaire » et en modulant le degré de certitude."
+      },
+      {
+        "topic": "المنطق",
+        "cue": "la contingence",
+        "ar": "عدم الحتمية",
+        "prompt": "Fais une intervention orale structurée en utilisant « la contingence », avec une conclusion qui nuance ton propos."
+      },
+      {
+        "topic": "المنطق",
+        "cue": "l’axiome",
+        "ar": "المسلّمة",
+        "prompt": "Construis une argumentation subtile en utilisant « l’axiome », puis explicite une limite implicite."
+      },
+      {
+        "topic": "الفلسفة",
+        "cue": "l’épistémologie",
+        "ar": "نظرية المعرفة",
+        "prompt": "Critique un raisonnement trop catégorique en intégrant « l’épistémologie » et en proposant une distinction."
+      },
+      {
+        "topic": "الفلسفة",
+        "cue": "l’ontologie",
+        "ar": "علم الوجود",
+        "prompt": "Imagine un dialogue où « l’ontologie » est pertinent et adapte le registre à ton interlocuteur."
+      },
+      {
+        "topic": "الفلسفة",
+        "cue": "la téléologie",
+        "ar": "الغائية",
+        "prompt": "Développe une interprétation nuancée en employant « la téléologie » et réfute une lecture simpliste."
+      },
+      {
+        "topic": "الفلسفة",
+        "cue": "le déterminisme",
+        "ar": "الحتمية",
+        "prompt": "Présente une objection de fond en utilisant « le déterminisme », sans caricaturer la position adverse."
+      },
+      {
+        "topic": "الفلسفة",
+        "cue": "l’immanence",
+        "ar": "المحايثة",
+        "prompt": "Illustre le sens ou la fonction de « l’immanence » par un exemple précis, puis analyse-le."
+      },
+      {
+        "topic": "الفلسفة",
+        "cue": "la transcendance",
+        "ar": "التعالي",
+        "prompt": "Élabore une synthèse critique avec « la transcendance » et explicite les présupposés de ton propos."
+      },
+      {
+        "topic": "الفلسفة",
+        "cue": "la dialectique",
+        "ar": "الجدلية",
+        "prompt": "Construis une réponse persuasive en employant « la dialectique » et en modulant le degré de certitude."
+      },
+      {
+        "topic": "الفلسفة",
+        "cue": "le pragmatisme",
+        "ar": "البراغماتية",
+        "prompt": "Fais une intervention orale structurée en utilisant « le pragmatisme », avec une conclusion qui nuance ton propos."
+      },
+      {
+        "topic": "الفلسفة",
+        "cue": "la phénoménologie",
+        "ar": "علم الظواهر",
+        "prompt": "Construis une argumentation subtile en utilisant « la phénoménologie », puis explicite une limite implicite."
+      },
+      {
+        "topic": "الفلسفة",
+        "cue": "le nihilisme",
+        "ar": "العدمية",
+        "prompt": "Reformule une idée complexe pour deux publics différents en employant « le nihilisme »."
+      },
+      {
+        "topic": "اللغة والأدب",
+        "cue": "la polysémie",
+        "ar": "تعدد المعاني",
+        "prompt": "Imagine un dialogue où « la polysémie » est pertinent et adapte le registre à ton interlocuteur."
+      },
+      {
+        "topic": "اللغة والأدب",
+        "cue": "l’implicite",
+        "ar": "المعنى الضمني",
+        "prompt": "Développe une interprétation nuancée en employant « l’implicite » et réfute une lecture simpliste."
+      },
+      {
+        "topic": "اللغة والأدب",
+        "cue": "la connotation",
+        "ar": "الإيحاء الدلالي",
+        "prompt": "Présente une objection de fond en utilisant « la connotation », sans caricaturer la position adverse."
+      },
+      {
+        "topic": "اللغة والأدب",
+        "cue": "la dénotation",
+        "ar": "الدلالة المباشرة",
+        "prompt": "Illustre le sens ou la fonction de « la dénotation » par un exemple précis, puis analyse-le."
+      },
+      {
+        "topic": "اللغة والأدب",
+        "cue": "l’intertextualité",
+        "ar": "التناص",
+        "prompt": "Élabore une synthèse critique avec « l’intertextualité » et explicite les présupposés de ton propos."
+      },
+      {
+        "topic": "اللغة والأدب",
+        "cue": "la focalisation",
+        "ar": "التبئير السردي",
+        "prompt": "Construis une réponse persuasive en employant « la focalisation » et en modulant le degré de certitude."
+      },
+      {
+        "topic": "اللغة والأدب",
+        "cue": "la digression",
+        "ar": "الاستطراد",
+        "prompt": "Fais une intervention orale structurée en utilisant « la digression », avec une conclusion qui nuance ton propos."
+      },
+      {
+        "topic": "اللغة والأدب",
+        "cue": "la prosodie",
+        "ar": "الإيقاع والنبر",
+        "prompt": "Construis une argumentation subtile en utilisant « la prosodie », puis explicite une limite implicite."
+      },
+      {
+        "topic": "اللغة والأدب",
+        "cue": "le registre soutenu",
+        "ar": "السجل اللغوي الراقي",
+        "prompt": "Reformule une idée complexe pour deux publics différents en employant « le registre soutenu »."
+      },
+      {
+        "topic": "اللغة والأدب",
+        "cue": "l’idiolecte",
+        "ar": "الأسلوب اللغوي الفردي",
+        "prompt": "Critique un raisonnement trop catégorique en intégrant « l’idiolecte » et en proposant une distinction."
+      },
+      {
+        "topic": "التعبيرات الاصطلاحية",
+        "cue": "mettre les bouchées doubles",
+        "ar": "يضاعف جهده",
+        "prompt": "Développe une interprétation nuancée en employant « mettre les bouchées doubles » et réfute une lecture simpliste."
+      },
+      {
+        "topic": "التعبيرات الاصطلاحية",
+        "cue": "tirer son épingle du jeu",
+        "ar": "يخرج من الموقف بنجاح",
+        "prompt": "Présente une objection de fond en utilisant « tirer son épingle du jeu », sans caricaturer la position adverse."
+      },
+      {
+        "topic": "التعبيرات الاصطلاحية",
+        "cue": "mettre de l’eau dans son vin",
+        "ar": "يخفف من تشدده",
+        "prompt": "Illustre le sens ou la fonction de « mettre de l’eau dans son vin » par un exemple précis, puis analyse-le."
+      },
+      {
+        "topic": "التعبيرات الاصطلاحية",
+        "cue": "prendre le contre-pied",
+        "ar": "يتخذ موقفاً معاكساً",
+        "prompt": "Élabore une synthèse critique avec « prendre le contre-pied » et explicite les présupposés de ton propos."
+      },
+      {
+        "topic": "التعبيرات الاصطلاحية",
+        "cue": "couper court à",
+        "ar": "يضع حداً سريعاً لـ",
+        "prompt": "Construis une réponse persuasive en employant « couper court à » et en modulant le degré de certitude."
+      },
+      {
+        "topic": "التعبيرات الاصطلاحية",
+        "cue": "mener en bateau",
+        "ar": "يخدع شخصاً",
+        "prompt": "Fais une intervention orale structurée en utilisant « mener en bateau », avec une conclusion qui nuance ton propos."
+      },
+      {
+        "topic": "التعبيرات الاصطلاحية",
+        "cue": "mettre la puce à l’oreille",
+        "ar": "يثير الشك",
+        "prompt": "Construis une argumentation subtile en utilisant « mettre la puce à l’oreille », puis explicite une limite implicite."
+      },
+      {
+        "topic": "التعبيرات الاصطلاحية",
+        "cue": "tenir la dragée haute",
+        "ar": "يقف نداً قوياً",
+        "prompt": "Reformule une idée complexe pour deux publics différents en employant « tenir la dragée haute »."
+      },
+      {
+        "topic": "التعبيرات الاصطلاحية",
+        "cue": "faire la part des choses",
+        "ar": "يميّز بين الأمور",
+        "prompt": "Critique un raisonnement trop catégorique en intégrant « faire la part des choses » et en proposant une distinction."
+      },
+      {
+        "topic": "التعبيرات الاصطلاحية",
+        "cue": "avoir voix au chapitre",
+        "ar": "يكون له رأي مسموع",
+        "prompt": "Imagine un dialogue où « avoir voix au chapitre » est pertinent et adapte le registre à ton interlocuteur."
+      },
+      {
+        "topic": "الدقة",
+        "cue": "circonspect",
+        "ar": "حذر ومتأن",
+        "prompt": "Présente une objection de fond en utilisant « circonspect », sans caricaturer la position adverse."
+      },
+      {
+        "topic": "الدقة",
+        "cue": "vétilleux",
+        "ar": "شديد التدقيق في الصغائر",
+        "prompt": "Illustre le sens ou la fonction de « vétilleux » par un exemple précis, puis analyse-le."
+      },
+      {
+        "topic": "الدقة",
+        "cue": "péremptoire",
+        "ar": "جازم لا يقبل الاعتراض",
+        "prompt": "Élabore une synthèse critique avec « péremptoire » et explicite les présupposés de ton propos."
+      },
+      {
+        "topic": "الدقة",
+        "cue": "lacunaire",
+        "ar": "ناقص أو مليء بالثغرات",
+        "prompt": "Construis une réponse persuasive en employant « lacunaire » et en modulant le degré de certitude."
+      },
+      {
+        "topic": "الدقة",
+        "cue": "ubiquitaire",
+        "ar": "موجود في كل مكان",
+        "prompt": "Fais une intervention orale structurée en utilisant « ubiquitaire », avec une conclusion qui nuance ton propos."
+      },
+      {
+        "topic": "الدقة",
+        "cue": "équivoque",
+        "ar": "ملتبس",
+        "prompt": "Construis une argumentation subtile en utilisant « équivoque », puis explicite une limite implicite."
+      },
+      {
+        "topic": "الدقة",
+        "cue": "fallacieux",
+        "ar": "مضلل",
+        "prompt": "Reformule une idée complexe pour deux publics différents en employant « fallacieux »."
+      },
+      {
+        "topic": "الدقة",
+        "cue": "subreptice",
+        "ar": "خفي أو متسلل",
+        "prompt": "Critique un raisonnement trop catégorique en intégrant « subreptice » et en proposant une distinction."
+      },
+      {
+        "topic": "الدقة",
+        "cue": "prégnant",
+        "ar": "شديد الحضور والتأثير",
+        "prompt": "Imagine un dialogue où « prégnant » est pertinent et adapte le registre à ton interlocuteur."
+      },
+      {
+        "topic": "الدقة",
+        "cue": "inéluctable",
+        "ar": "لا مفر منه",
+        "prompt": "Développe une interprétation nuancée en employant « inéluctable » et réfute une lecture simpliste."
+      },
+      {
+        "topic": "المجتمع والفكر",
+        "cue": "l’anomie",
+        "ar": "تفكك المعايير الاجتماعية",
+        "prompt": "Illustre le sens ou la fonction de « l’anomie » par un exemple précis, puis analyse-le."
+      },
+      {
+        "topic": "المجتمع والفكر",
+        "cue": "la doxa",
+        "ar": "الرأي الشائع السائد",
+        "prompt": "Élabore une synthèse critique avec « la doxa » et explicite les présupposés de ton propos."
+      },
+      {
+        "topic": "المجتمع والفكر",
+        "cue": "la marchandisation",
+        "ar": "تحويل الشيء إلى سلعة",
+        "prompt": "Construis une réponse persuasive en employant « la marchandisation » et en modulant le degré de certitude."
+      },
+      {
+        "topic": "المجتمع والفكر",
+        "cue": "la réification",
+        "ar": "التشييء",
+        "prompt": "Fais une intervention orale structurée en utilisant « la réification », avec une conclusion qui nuance ton propos."
+      },
+      {
+        "topic": "المجتمع والفكر",
+        "cue": "la normalisation",
+        "ar": "التوحيد المعياري",
+        "prompt": "Construis une argumentation subtile en utilisant « la normalisation », puis explicite une limite implicite."
+      },
+      {
+        "topic": "المجتمع والفكر",
+        "cue": "la polarisation",
+        "ar": "الاستقطاب",
+        "prompt": "Reformule une idée complexe pour deux publics différents en employant « la polarisation »."
+      },
+      {
+        "topic": "المجتمع والفكر",
+        "cue": "le cloisonnement",
+        "ar": "العزل بين المجالات",
+        "prompt": "Critique un raisonnement trop catégorique en intégrant « le cloisonnement » et en proposant une distinction."
+      },
+      {
+        "topic": "المجتمع والفكر",
+        "cue": "l’ostracisme",
+        "ar": "النبذ الاجتماعي",
+        "prompt": "Imagine un dialogue où « l’ostracisme » est pertinent et adapte le registre à ton interlocuteur."
+      },
+      {
+        "topic": "المجتمع والفكر",
+        "cue": "le corporatisme",
+        "ar": "النزعة الفئوية المهنية",
+        "prompt": "Développe une interprétation nuancée en employant « le corporatisme » et réfute une lecture simpliste."
+      },
+      {
+        "topic": "المجتمع والفكر",
+        "cue": "la patrimonialisation",
+        "ar": "إضفاء صفة التراث",
+        "prompt": "Présente une objection de fond en utilisant « la patrimonialisation », sans caricaturer la position adverse."
+      },
+      {
+        "topic": "القانون والسياسة",
+        "cue": "la caducité",
+        "ar": "سقوط المفعول",
+        "prompt": "Élabore une synthèse critique avec « la caducité » et explicite les présupposés de ton propos."
+      },
+      {
+        "topic": "القانون والسياسة",
+        "cue": "l’irrecevabilité",
+        "ar": "عدم قبول الدعوى",
+        "prompt": "Construis une réponse persuasive en employant « l’irrecevabilité » et en modulant le degré de certitude."
+      },
+      {
+        "topic": "القانون والسياسة",
+        "cue": "la forclusion",
+        "ar": "سقوط الحق في الإجراء بانقضاء الأجل",
+        "prompt": "Fais une intervention orale structurée en utilisant « la forclusion », avec une conclusion qui nuance ton propos."
+      },
+      {
+        "topic": "القانون والسياسة",
+        "cue": "la dérogation",
+        "ar": "الاستثناء من القاعدة",
+        "prompt": "Construis une argumentation subtile en utilisant « la dérogation », puis explicite une limite implicite."
+      },
+      {
+        "topic": "القانون والسياسة",
+        "cue": "l’abrogation",
+        "ar": "إلغاء التشريع",
+        "prompt": "Reformule une idée complexe pour deux publics différents en employant « l’abrogation »."
+      },
+      {
+        "topic": "القانون والسياسة",
+        "cue": "l’usufruit",
+        "ar": "حق الانتفاع",
+        "prompt": "Critique un raisonnement trop catégorique en intégrant « l’usufruit » et en proposant une distinction."
+      },
+      {
+        "topic": "القانون والسياسة",
+        "cue": "la prérogative",
+        "ar": "الصلاحية الخاصة",
+        "prompt": "Imagine un dialogue où « la prérogative » est pertinent et adapte le registre à ton interlocuteur."
+      },
+      {
+        "topic": "القانون والسياسة",
+        "cue": "l’injonction",
+        "ar": "الأمر الملزم",
+        "prompt": "Développe une interprétation nuancée en employant « l’injonction » et réfute une lecture simpliste."
+      },
+      {
+        "topic": "القانون والسياسة",
+        "cue": "la collusion",
+        "ar": "التواطؤ",
+        "prompt": "Présente une objection de fond en utilisant « la collusion », sans caricaturer la position adverse."
+      },
+      {
+        "topic": "القانون والسياسة",
+        "cue": "la prévarication",
+        "ar": "إخلال الموظف بواجباته",
+        "prompt": "Illustre le sens ou la fonction de « la prévarication » par un exemple précis, puis analyse-le."
+      },
+      {
+        "topic": "التحليل المعمق",
+        "cue": "l’hétérogénéité",
+        "ar": "عدم التجانس",
+        "prompt": "Construis une réponse persuasive en employant « l’hétérogénéité » et en modulant le degré de certitude."
+      },
+      {
+        "topic": "التحليل المعمق",
+        "cue": "la concomitance",
+        "ar": "التزامن",
+        "prompt": "Fais une intervention orale structurée en utilisant « la concomitance », avec une conclusion qui nuance ton propos."
+      },
+      {
+        "topic": "التحليل المعمق",
+        "cue": "la dichotomie",
+        "ar": "الثنائية التقسيمية",
+        "prompt": "Construis une argumentation subtile en utilisant « la dichotomie », puis explicite une limite implicite."
+      },
+      {
+        "topic": "التحليل المعمق",
+        "cue": "la hiérarchisation",
+        "ar": "الترتيب الهرمي",
+        "prompt": "Reformule une idée complexe pour deux publics différents en employant « la hiérarchisation »."
+      },
+      {
+        "topic": "التحليل المعمق",
+        "cue": "la récursivité",
+        "ar": "الاستدعاء الذاتي",
+        "prompt": "Critique un raisonnement trop catégorique en intégrant « la récursivité » et en proposant une distinction."
+      },
+      {
+        "topic": "التحليل المعمق",
+        "cue": "la discontinuité",
+        "ar": "الانقطاع",
+        "prompt": "Imagine un dialogue où « la discontinuité » est pertinent et adapte le registre à ton interlocuteur."
+      },
+      {
+        "topic": "التحليل المعمق",
+        "cue": "la stratification",
+        "ar": "التطبق",
+        "prompt": "Développe une interprétation nuancée en employant « la stratification » et réfute une lecture simpliste."
+      },
+      {
+        "topic": "التحليل المعمق",
+        "cue": "l’agrégation",
+        "ar": "التجميع",
+        "prompt": "Présente une objection de fond en utilisant « l’agrégation », sans caricaturer la position adverse."
+      },
+      {
+        "topic": "التحليل المعمق",
+        "cue": "la granularité",
+        "ar": "درجة التفصيل",
+        "prompt": "Illustre le sens ou la fonction de « la granularité » par un exemple précis, puis analyse-le."
+      },
+      {
+        "topic": "التحليل المعمق",
+        "cue": "la non-linéarité",
+        "ar": "اللاخطية",
+        "prompt": "Élabore une synthèse critique avec « la non-linéarité » et explicite les présupposés de ton propos."
+      },
+      {
+        "topic": "الأسلوب الراقي",
+        "cue": "à tout le moins",
+        "ar": "على أقل تقدير",
+        "prompt": "Fais une intervention orale structurée en utilisant « à tout le moins », avec une conclusion qui nuance ton propos."
+      },
+      {
+        "topic": "الأسلوب الراقي",
+        "cue": "tant s’en faut",
+        "ar": "بل بعيد كل البعد",
+        "prompt": "Construis une argumentation subtile en utilisant « tant s’en faut », puis explicite une limite implicite."
+      },
+      {
+        "topic": "الأسلوب الراقي",
+        "cue": "quoi qu’il en soit",
+        "ar": "أياً يكن الأمر",
+        "prompt": "Reformule une idée complexe pour deux publics différents en employant « quoi qu’il en soit »."
+      },
+      {
+        "topic": "الأسلوب الراقي",
+        "cue": "pour peu que",
+        "ar": "شريطة قدر يسير من",
+        "prompt": "Critique un raisonnement trop catégorique en intégrant « pour peu que » et en proposant une distinction."
+      },
+      {
+        "topic": "الأسلوب الراقي",
+        "cue": "nonobstant",
+        "ar": "على الرغم من",
+        "prompt": "Imagine un dialogue où « nonobstant » est pertinent et adapte le registre à ton interlocuteur."
+      },
+      {
+        "topic": "الأسلوب الراقي",
+        "cue": "à rebours de",
+        "ar": "عكس اتجاه",
+        "prompt": "Développe une interprétation nuancée en employant « à rebours de » et réfute une lecture simpliste."
+      },
+      {
+        "topic": "الأسلوب الراقي",
+        "cue": "à l’insu de",
+        "ar": "دون علم",
+        "prompt": "Présente une objection de fond en utilisant « à l’insu de », sans caricaturer la position adverse."
+      },
+      {
+        "topic": "الأسلوب الراقي",
+        "cue": "en filigrane",
+        "ar": "بشكل ضمني خفي",
+        "prompt": "Illustre le sens ou la fonction de « en filigrane » par un exemple précis, puis analyse-le."
+      },
+      {
+        "topic": "الأسلوب الراقي",
+        "cue": "de surcroît",
+        "ar": "علاوة على ذلك",
+        "prompt": "Élabore une synthèse critique avec « de surcroît » et explicite les présupposés de ton propos."
+      },
+      {
+        "topic": "الأسلوب الراقي",
+        "cue": "à juste titre",
+        "ar": "عن حق",
+        "prompt": "Construis une réponse persuasive en employant « à juste titre » et en modulant le degré de certitude."
+      }
+    ]
+  }
+}
